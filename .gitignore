@@ -8,3 +8,4 @@ dist/
 sites/*/capturas/
 sites/*/recursos/
 sites/ltb-concept/fotos/
+.railway/node_modules
