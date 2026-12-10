@@ -124,6 +124,11 @@ export const SITES = [
     include: ['index.html', 'og.jpg', 'fonts'],
     title: 'The Paris Photographer', what: 'Estudio de fotos y video · demo del asistente de WhatsApp e Instagram · París 16e', origin: '__ORIGIN__',
   },
+  {
+    name: 'pepe-pena', kind: 'static', from: '.',
+    include: ['index.html', 'og.jpg', 'crow-icon.png', 'crow-wordmark.png', 'img', 'fonts'],
+    title: 'Pepe Peña · Arquitecto', what: 'Arquitecto · web de obras y contacto por WhatsApp · La Barra, Punta del Este', origin: '__ORIGIN__',
+  },
 ]
 
 // ROOT_SITE: el servicio de Railway que sirve una sola muestra en la raíz de su propio dominio
