@@ -7,8 +7,12 @@ Instagram profesional, ni obras publicadas aparte del parador: esta es la págin
 - **Lo real** (de su Facebook y de la prensa): arquitecto, recibido en la UBA, vive en La Barra.
   Proyectó el parador **Movistar Montoya Beach** (playa Montoya). Las dos citas de Revista Gente son
   textuales. La nota de LR21 no se pudo leer entera (el sitio bloquea), así que esa tarjeta no lleva cita.
-- **Lo de ejemplo** (con cartel «Ejemplo»): las tres obras de la grilla, el retrato «PP», y todos los
-  dibujos de `img/`, que son ilustraciones SVG propias. No usamos fotos de nadie.
+- **Foto real:** `img/casa-tipologia.webp`, la única obra que Pepe tiene en su Facebook (foto de perfil
+  del 8/9/2024, pública). En los comentarios él dice que es «una tipología de casas que diseñé». Está
+  recortada para sacar el título «ARQUITECTO PEPE PEÑA»; el original queda en `recursos/` (fuera de git).
+  Va en la portada, en la primera obra de la grilla y en `og.jpg`.
+- **Lo de ejemplo** (con cartel «Ejemplo»): el parador (dibujo, no hay foto), las otras dos obras, el
+  retrato «PP» y los SVG de `img/`. Las fotos familiares de su Facebook no se usan.
 - **Por confirmar con Pepe:** servicios (los cuatro son una propuesta), los pasos de «Cómo trabajo», el
   año del parador y su rol exacto, y las zonas.
 - **WhatsApp:** falta el número. Va en `WHATSAPP`, al principio del `<script>`. Sin número, el
