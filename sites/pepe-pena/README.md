@@ -13,8 +13,9 @@ Instagram profesional, ni obras publicadas aparte del parador: esta es la págin
   Va en la portada, en la primera obra de la grilla y en `og.jpg`.
 - **Foto del parador:** `img/parador-2007.jpg` es la única foto que hay en internet (LatinSpots, nota del
   26/01/2007; 200×160 px). Va chica, en su tamaño real (agrandada se pixelaba), dentro de la ficha. La imagen grande del parador
-  es `img/la-barra.webp`: la costa de La Barra, **no el parador**; foto de Rosina Peixoto en Wikimedia
-  Commons («En La Barra.JPG», 2016), licencia CC BY-SA 4.0, con el crédito en el pie de foto (obligatorio).
+  es `img/playa-montoya.webp`: playa Montoya hoy, **no el parador**. Es un recorte de la foto que bajó Juan
+  (`recursos/montoya-original.jpg`, fuente desconocida): se cortó la parte de arriba porque ahí se ve el
+  parador actual de Reserva Montoya, que no es de Pepe. Para la web final, conseguir una foto con permiso.
   No usar fotos de «Playa Movistar» de Mar del Plata ni de paradores actuales de Montoya: no son de Pepe. Es una foto de prensa: para la web
   final de Pepe hay que reemplazarla por fotos suyas o pedir permiso. La nota confirma la temporada 2007 y
   los datos del parador (decks, restaurante, pilates, gimnasio, Gaby Alvarez de RR.PP.).
