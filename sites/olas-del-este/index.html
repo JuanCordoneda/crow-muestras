@@ -182,8 +182,10 @@ svg.i.lleno{fill:currentColor;stroke:none}
 .clases{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:18px}
 .clase{display:flex;flex-direction:column;background:var(--arena3);border-radius:22px;overflow:hidden;box-shadow:var(--sombra);transition:transform .2s,box-shadow .2s}
 .clase:hover{transform:translateY(-4px);box-shadow:0 1px 2px rgba(8,48,61,.06),0 20px 44px rgba(8,48,61,.14)}
-.clase-arte{position:relative;height:132px;overflow:hidden}
-.clase-arte svg{position:absolute;inset:0;width:100%;height:100%}
+.clase-arte{position:relative;height:190px;overflow:hidden;background:var(--arena2)}
+.clase-arte img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.clase:hover .clase-arte img{transform:scale(1.05)}
+.ej{position:absolute;right:10px;bottom:10px;background:rgba(8,48,61,.72);color:#fff;font-size:11px;font-weight:600;letter-spacing:.02em;padding:4px 9px;border-radius:999px;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
 .nivel{position:absolute;left:16px;top:14px;background:rgba(255,255,255,.9);color:var(--abismo);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border-radius:999px}
 .clase-txt{display:flex;flex-direction:column;flex:1;padding:20px 20px 22px}
 .clase h3{font:400 30px/1 var(--display);text-transform:uppercase;letter-spacing:.015em;color:var(--abismo)}
@@ -196,6 +198,19 @@ svg.i.lleno{fill:currentColor;stroke:none}
 .clase-acc .btn{flex:1;min-height:46px;padding:10px 14px;font-size:14.5px}
 .ninos{display:flex;gap:14px;align-items:flex-start;margin-top:22px;padding:18px 20px;background:var(--espuma);border-radius:18px;color:var(--abismo);font-size:15.5px}
 .ninos svg{width:28px;height:28px;color:var(--mar)}
+
+/* Galería */
+.galeria{padding-top:0}
+.mosaico{display:grid;grid-template-columns:repeat(2,1fr);grid-auto-rows:150px;grid-auto-flow:dense;gap:10px}
+.mosaico figure{position:relative;margin:0;border-radius:18px;overflow:hidden;background:var(--arena2)}
+.mosaico img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.mosaico figure:hover img{transform:scale(1.04)}
+.m-grande{grid-column:span 2;grid-row:span 2}
+.m-alta{grid-row:span 2}
+.m-alta img{object-position:50% 88%}
+@media (min-width:760px){.mosaico{grid-template-columns:repeat(4,1fr);grid-auto-rows:230px;gap:14px}}
+.galeria-pie{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin-top:20px}
+.galeria-pie p{font-size:14.5px;color:var(--mudo)}
 
 /* Por qué */
 .porque{background:var(--abismo);color:var(--espuma);position:relative}
@@ -409,8 +424,9 @@ svg.i.lleno{fill:currentColor;stroke:none}
 
       <div class="clases">
         <article class="clase sube">
-          <div class="clase-arte" aria-hidden="true">
-            <svg viewBox="0 0 300 132" preserveAspectRatio="xMidYMid slice"><rect width="300" height="132" fill="#cdeef0"/><circle cx="238" cy="60" r="26" fill="#ffb27f"/><path d="M0 78c40-12 70-12 100 0s70 12 100 0 70-12 100 0v54H0z" fill="#7fd0cc"/><path d="M0 98c40-8 70-8 100 0s70 8 100 0 70-8 100 0v34H0z" fill="#33b5b8"/><path d="M0 116c50-6 100-6 150 0s100 6 150 0v16H0z" fill="#f4e7cd"/></svg>
+          <div class="clase-arte">
+            <img src="img/iniciacion.jpg" alt="Instructor enseñando a pararse en la tabla sobre la arena" width="1400" height="933" loading="lazy" decoding="async">
+            <span class="ej">Foto de ejemplo</span>
             <span class="nivel">Nunca surfeaste</span>
           </div>
           <div class="clase-txt">
@@ -429,8 +445,9 @@ svg.i.lleno{fill:currentColor;stroke:none}
         </article>
 
         <article class="clase sube">
-          <div class="clase-arte" aria-hidden="true">
-            <svg viewBox="0 0 300 132" preserveAspectRatio="xMidYMid slice"><rect width="300" height="132" fill="#a9e0e2"/><path d="M0 70c30-30 70-46 120-40 34 4 50 22 44 40-6-14-26-22-48-14C86 66 60 86 0 86z" fill="#1f8f9c"/><path d="M118 30c34 4 50 22 44 40-5-10-16-16-30-16" fill="none" stroke="#e6f6f4" stroke-width="5" stroke-linecap="round"/><path d="M0 86c60 0 90-20 150-20s90 20 150 20v46H0z" fill="#0f6476"/><path d="M0 112c50-6 100-6 150 0s100 6 150 0v20H0z" fill="#45bdbd"/></svg>
+          <div class="clase-arte">
+            <img src="img/perfeccionamiento.jpg" alt="Surfista tomando una ola al atardecer" width="1400" height="933" loading="lazy" decoding="async">
+            <span class="ej">Foto de ejemplo</span>
             <span class="nivel">Ya te parás</span>
           </div>
           <div class="clase-txt">
@@ -449,8 +466,9 @@ svg.i.lleno{fill:currentColor;stroke:none}
         </article>
 
         <article class="clase sube">
-          <div class="clase-arte" aria-hidden="true">
-            <svg viewBox="0 0 300 132" preserveAspectRatio="xMidYMid slice"><rect width="300" height="132" fill="#ffe0c2"/><circle cx="150" cy="70" r="40" fill="#ff8a5b"/><path d="M0 84c40-10 70-10 100 0s70 10 100 0 70-10 100 0v48H0z" fill="#33b5b8"/><path d="M112 98c20-8 56-8 76 0-20 6-56 6-76 0z" fill="#fbf5e8"/><path d="M0 110c50-6 100-6 150 0s100 6 150 0v22H0z" fill="#1a8796"/></svg>
+          <div class="clase-arte">
+            <img src="img/privadas.jpg" alt="Instructor con un alumno dentro del agua" width="1400" height="933" loading="lazy" decoding="async">
+            <span class="ej">Foto de ejemplo</span>
             <span class="nivel">Uno a uno</span>
           </div>
           <div class="clase-txt">
@@ -469,8 +487,9 @@ svg.i.lleno{fill:currentColor;stroke:none}
         </article>
 
         <article class="clase sube">
-          <div class="clase-arte" aria-hidden="true">
-            <svg viewBox="0 0 300 132" preserveAspectRatio="xMidYMid slice"><rect width="300" height="132" fill="#cdeef0"/><path d="M0 64c40-10 70-10 100 0s70 10 100 0 70-10 100 0v68H0z" fill="#45bdbd"/><path d="M0 92c50-8 100-8 150 0s100 8 150 0v40H0z" fill="#f4e7cd"/><g fill="#ff8a5b"><path d="M40 104c14-6 40-6 54 0-14 5-40 5-54 0z"/></g><g fill="#0f6476"><path d="M118 112c14-6 40-6 54 0-14 5-40 5-54 0z"/></g><g fill="#dc4b22"><path d="M196 102c14-6 40-6 54 0-14 5-40 5-54 0z"/></g></svg>
+          <div class="clase-arte">
+            <img src="img/grupales.jpg" alt="Grupo con tablas de surf caminando hacia el mar" width="1400" height="863" loading="lazy" decoding="async">
+            <span class="ej">Foto de ejemplo</span>
             <span class="nivel">En grupo</span>
           </div>
           <div class="clase-txt">
@@ -492,6 +511,26 @@ svg.i.lleno{fill:currentColor;stroke:none}
       <div class="ninos sube">
         <svg class="i" aria-hidden="true"><use href="#i-chicos"/></svg>
         <p><b>Clases para niños:</b> desde los <span class="tbd">[completar: edad mínima]</span> años. <span class="tbd">[completar: ¿algún adulto tiene que quedarse en la playa?]</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── Galería ───────── -->
+  <section class="seccion galeria" id="galeria" aria-labelledby="galeria-t">
+    <div class="wrap">
+      <div class="cabeza sube">
+        <p class="antetitulo">Así se vive</p>
+        <h2 id="galeria-t">Un día en el agua</h2>
+      </div>
+      <div class="mosaico">
+        <figure class="m-grande sube"><img src="img/galeria-1.jpg" alt="Instructores y chicos entrando al mar con sus tablas" width="1100" height="1650" loading="lazy" decoding="async"><span class="ej">Foto de ejemplo</span></figure>
+        <figure class="m-alta sube"><img src="img/galeria-2.jpg" alt="Surfista girando en una ola" width="1200" height="1500" loading="lazy" decoding="async"><span class="ej">Foto de ejemplo</span></figure>
+        <figure class="sube"><img src="img/galeria-3.jpg" alt="Alumnos practicando la remada en la arena" width="1200" height="800" loading="lazy" decoding="async"><span class="ej">Foto de ejemplo</span></figure>
+        <figure class="sube"><img src="img/galeria-4.jpg" alt="Instructor y alumna con la tabla en la orilla" width="1200" height="800" loading="lazy" decoding="async"><span class="ej">Foto de ejemplo</span></figure>
+      </div>
+      <div class="galeria-pie sube">
+        <p><span class="tbd">[completar: fotos reales de sus clases y alumnos]</span></p>
+        <a class="btn btn-linea btn-chico" href="#" data-insta><svg class="i" aria-hidden="true"><use href="#i-insta"/></svg>Más fotos en Instagram</a>
       </div>
     </div>
   </section>
@@ -775,6 +814,18 @@ svg.i.lleno{fill:currentColor;stroke:none}
     'Reservas en AimHarder': ['Reservas no AimHarder', 'Bookings on AimHarder'],
     'Olas del Este · Escuela de surf': ['Olas del Este · Escola de surf', 'Olas del Este · Surf school'],
     'Diseño y desarrollo': ['Design e desenvolvimento', 'Design & development'],
+    'Foto de ejemplo': ['Foto de exemplo', 'Sample photo'],
+    'Así se vive': ['Assim é', 'This is how it feels'],
+    'Un día en el agua': ['Um dia na água', 'A day in the water'],
+    'Más fotos en Instagram': ['Mais fotos no Instagram', 'More photos on Instagram'],
+    'Instructor enseñando a pararse en la tabla sobre la arena': ['Instrutor ensinando a ficar de pé na prancha na areia', 'Instructor teaching the pop-up on the sand'],
+    'Surfista tomando una ola al atardecer': ['Surfista pegando uma onda ao pôr do sol', 'Surfer riding a wave at sunset'],
+    'Instructor con un alumno dentro del agua': ['Instrutor com um aluno dentro da água', 'Instructor with a student in the water'],
+    'Grupo con tablas de surf caminando hacia el mar': ['Grupo com pranchas de surf indo para o mar', 'Group with surfboards walking to the sea'],
+    'Instructores y chicos entrando al mar con sus tablas': ['Instrutores e crianças entrando no mar com as pranchas', 'Instructors and kids heading into the sea with their boards'],
+    'Surfista girando en una ola': ['Surfista fazendo uma curva na onda', 'Surfer turning on a wave'],
+    'Alumnos practicando la remada en la arena': ['Alunos praticando a remada na areia', 'Students practising paddling on the sand'],
+    'Instructor y alumna con la tabla en la orilla': ['Instrutor e aluna com a prancha na beira do mar', 'Instructor and student with the board at the shoreline'],
     // Atributos (aria-label, title) y mensajes de WhatsApp
     'Olas del Este, inicio': ['Olas del Este, início', 'Olas del Este, home'],
     'Secciones': ['Seções', 'Sections'],
@@ -807,8 +858,8 @@ svg.i.lleno{fill:currentColor;stroke:none}
       else if (c.nodeType === 1 && !/^(SCRIPT|STYLE|svg)$/.test(c.nodeName) && c.getAttribute('translate') !== 'no' && !c.classList.contains('tbd')) juntar(c);
     }
   })(document.body);
-  document.querySelectorAll('[aria-label],[title],[data-msg]').forEach(function (el) {
-    ['aria-label', 'title', 'data-msg'].forEach(function (a) { if (el.hasAttribute(a) && T[el.getAttribute(a)]) atributos.push({ el: el, a: a, es: el.getAttribute(a) }); });
+  document.querySelectorAll('[aria-label],[title],[data-msg],[alt]').forEach(function (el) {
+    ['aria-label', 'title', 'data-msg', 'alt'].forEach(function (a) { if (el.hasAttribute(a) && T[el.getAttribute(a)]) atributos.push({ el: el, a: a, es: el.getAttribute(a) }); });
   });
   var titulo = document.title;
 

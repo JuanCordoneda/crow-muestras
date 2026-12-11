@@ -131,7 +131,7 @@ export const SITES = [
   },
   {
     name: 'olas-del-este', kind: 'static', from: '.',
-    include: ['index.html', 'og.jpg', 'crow-icon.png', 'crow-wordmark.png', 'fonts'],
+    include: ['index.html', 'og.jpg', 'crow-icon.png', 'crow-wordmark.png', 'img', 'fonts'],
     title: 'Olas del Este · Escuela de surf', what: 'Escuela de surf · web con reservas en AimHarder y WhatsApp · Punta del Este', origin: '__ORIGIN__',
   },
 ]

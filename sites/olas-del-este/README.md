@@ -8,8 +8,15 @@ la portada).
 - **Lo real:** nombre, Punta del Este, 5,0 en Google con 76 reseñas, reservas y pagos por AimHarder,
   tipos de clase (iniciación, perfeccionamiento, privadas, grupales; niños y adultos), tabla y traje
   incluidos. Precios: «a consultar».
-- **Lo de ejemplo:** los textos de cada clase y de «Por qué con nosotros» son una propuesta. Los dibujos
-  (mar, sol, surfista, tarjetas) son SVG/CSS propios; no hay fotos.
+- **Lo de ejemplo:** los textos de cada clase y de «Por qué con nosotros» son una propuesta. La portada
+  (mar, sol, surfista) es SVG/CSS propio.
+- **Fotos (`img/`):** son de Pexels, con licencia libre para uso comercial y sin obligación de citar al
+  autor, y en la página llevan el cartel «Foto de ejemplo». No son de la escuela. Cuando lleguen las
+  fotos reales, se reemplaza el archivo con el mismo nombre y se borra su `<span class="ej">`.
+  - `iniciacion.jpg`, `privadas.jpg`, `galeria-1/3/4.jpg`: serie de Kampus Production (pexels.com/photo/6299949,
+    6299964, 6299961, 6299942, 6299963)
+  - `perfeccionamiento.jpg`: pexels.com/photo/16354188 · `grupales.jpg`: Elle Hughes, pexels.com/photo/1549196 ·
+    `galeria-2.jpg`: pexels.com/photo/1650732
 - **Por completar** (marcado en amarillo como `[completar]` en la página): duración de cada clase, edad
   mínima de los chicos, certificaciones de los instructores, cómo trabajan la seguridad, punto de
   encuentro y ubicación exacta del mapa, horarios y temporada, email e Instagram, y tres respuestas de
