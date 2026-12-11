@@ -23,3 +23,7 @@ la portada).
 - **Links:** `AIMHARDER`, `WHATSAPP` e `INSTAGRAM` van al principio del `<script>`. Sin link de
   AimHarder, los botones de reserva muestran un aviso; sin número, WhatsApp se abre con el mensaje listo
   y deja elegir el contacto.
+- **Idiomas:** español, portugués (Brasil) e inglés, con el selector ES · PT · EN de la cabecera (o
+  `?lang=pt` / `?lang=en` en el link). Las traducciones están en la tabla `T` del `<script>`: cada texto
+  en español con su versión [portugués, inglés]. Si se cambia un texto en el HTML, hay que cambiar su
+  entrada en `T`, si no queda en español. Las marcas `[completar]` no se traducen.

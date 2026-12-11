@@ -80,6 +80,10 @@ svg.i.lleno{fill:currentColor;stroke:none}
 .topo nav a:not(.btn){text-decoration:none;color:var(--abismo)}
 .topo nav a:not(.btn):hover{color:var(--coral)}
 @media (max-width:860px){.topo nav a:not(.btn){display:none}}
+.idiomas{display:inline-flex;padding:3px;border-radius:999px;background:rgba(255,255,255,.6);border:1px solid rgba(8,48,61,.14)}
+.idiomas button{border:0;background:none;cursor:pointer;min-width:38px;height:34px;border-radius:999px;font-size:13px;font-weight:700;letter-spacing:.04em;color:var(--hondo)}
+.idiomas button[aria-pressed="true"]{background:var(--abismo);color:#fff}
+@media (max-width:520px){.topo nav .btn{display:none}.topo nav{gap:0}}
 
 /* ───────── Portada ───────── */
 .hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#bfe7ee 0%,#dff1ea 34%,#ffe6c8 68%,#ffc99f 100%);padding-top:68px}
@@ -321,7 +325,7 @@ svg.i.lleno{fill:currentColor;stroke:none}
   <symbol id="i-flecha" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
 </svg>
 
-<div class="faja"><div class="wrap"><b>Demo</b><span>Propuesta para Olas del Este · lo marcado <span class="tbd">[completar]</span> va con datos reales</span></div></div>
+<div class="faja" translate="no"><div class="wrap"><b>Demo</b><span>Propuesta para Olas del Este · lo marcado <span class="tbd">[completar]</span> va con datos reales</span></div></div>
 
 <header class="topo" id="topo">
   <div class="wrap topo-in">
@@ -333,6 +337,9 @@ svg.i.lleno{fill:currentColor;stroke:none}
       <a href="#clases">Clases</a>
       <a href="#por-que">Por qué nosotros</a>
       <a href="#donde">Dónde estamos</a>
+      <div class="idiomas" role="group" aria-label="Idioma · Língua · Language" translate="no">
+        <button type="button" data-idioma="es" aria-pressed="true">ES</button><button type="button" data-idioma="pt" aria-pressed="false">PT</button><button type="button" data-idioma="en" aria-pressed="false">EN</button>
+      </div>
       <a class="btn btn-reserva btn-chico" href="#" data-reservar>Reservar clase</a>
     </nav>
   </div>
@@ -344,12 +351,12 @@ svg.i.lleno{fill:currentColor;stroke:none}
 
     <div class="wrap hero-txt">
       <p class="ubic entra"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg>Escuela de surf · Punta del Este</p>
-      <h1 class="titulo entra"><span class="grande">Olas</span><span class="mano">del Este</span></h1>
+      <h1 class="titulo entra" translate="no"><span class="grande">Olas</span><span class="mano">del Este</span></h1>
       <p class="frase entra">Vení a pararte en tu primera ola.</p>
       <p class="sub entra">Clases de surf para niños y adultos en Punta del Este. La tabla y el traje los ponemos nosotros.</p>
       <div class="acciones entra" id="hero-acc">
         <a class="btn btn-reserva" href="#" data-reservar><svg class="i" aria-hidden="true"><use href="#i-calendario"/></svg>Reservar clase</a>
-        <a class="btn btn-wa" href="#" data-wa data-msg="Hola! Quiero info sobre las clases de surf."><svg class="i lleno" aria-hidden="true"><use href="#i-wa"/></svg>Escribinos<span class="solo-pc">&nbsp;por WhatsApp</span></a>
+        <a class="btn btn-wa" href="#" data-wa data-msg="Hola! Quiero info sobre las clases de surf."><svg class="i lleno" aria-hidden="true"><use href="#i-wa"/></svg><span>Escribinos<span class="solo-pc">&nbsp;por WhatsApp</span></span></a>
       </div>
       <p class="nota entra"><span class="estrellas" aria-hidden="true"><svg><use href="#i-estrella"/></svg><svg><use href="#i-estrella"/></svg><svg><use href="#i-estrella"/></svg><svg><use href="#i-estrella"/></svg><svg><use href="#i-estrella"/></svg></span>5,0 en Google · 76 reseñas</p>
     </div>
@@ -640,7 +647,7 @@ svg.i.lleno{fill:currentColor;stroke:none}
   </div>
   <div class="wrap credito">
     <span>© <span id="anio">2026</span> Olas del Este · Escuela de surf</span>
-    <span class="crow"><small>Diseño y desarrollo</small><img src="crow-icon.png" alt="" width="18" height="18"><img src="crow-wordmark.png" alt="Crow Agency" width="90" height="14"></span>
+    <span class="crow" translate="no"><small>Diseño y desarrollo</small><img src="crow-icon.png" alt="" width="18" height="18"><img src="crow-wordmark.png" alt="Crow Agency" width="90" height="14"></span>
   </div>
 </footer>
 
@@ -663,6 +670,167 @@ svg.i.lleno{fill:currentColor;stroke:none}
   var INSTAGRAM = '';
   // ───────────────────────────────────────────────────────────────────
 
+  // ── Idiomas: español (en el HTML), portugués de Brasil e inglés ────
+  // Cada texto de la página se busca tal cual en esta tabla: [portugués, inglés]. Lo marcado
+  // [completar] queda en español (es una nota para el dueño), igual que la marca y la faja de demo.
+  var T = {
+    'Ir al contenido': ['Ir para o conteúdo', 'Skip to content'],
+    'Clases': ['Aulas', 'Lessons'],
+    'Por qué nosotros': ['Por que nós', 'Why us'],
+    'Dónde estamos': ['Onde estamos', 'Where we are'],
+    'Reservar clase': ['Reservar aula', 'Book a lesson'],
+    'Escuela de surf · Punta del Este': ['Escola de surf · Punta del Este', 'Surf school · Punta del Este'],
+    'Vení a pararte en tu primera ola.': ['Venha ficar de pé na sua primeira onda.', 'Come stand up on your first wave.'],
+    'Clases de surf para niños y adultos en Punta del Este. La tabla y el traje los ponemos nosotros.': ['Aulas de surf para crianças e adultos em Punta del Este. A prancha e a roupa de neoprene são por nossa conta.', 'Surf lessons for kids and adults in Punta del Este. The board and wetsuit are on us.'],
+    'Escribinos': ['Fale com a gente', 'Message us'],
+    'por WhatsApp': ['no WhatsApp', 'on WhatsApp'],
+    '5,0 en Google · 76 reseñas': ['5,0 no Google · 76 avaliações', '5.0 on Google · 76 reviews'],
+    'En vivo': ['Ao vivo', 'Live'],
+    'El mar ahora en Punta del Este': ['O mar agora em Punta del Este', 'The sea right now in Punta del Este'],
+    'Olas': ['Ondas', 'Waves'],
+    'Período': ['Período', 'Period'],
+    'Viento': ['Vento', 'Wind'],
+    'Agua': ['Água', 'Water'],
+    'Cargando el pronóstico…': ['Carregando a previsão…', 'Loading the forecast…'],
+    'Pronóstico general de la zona (Open-Meteo), no de una playa en particular.': ['Previsão geral da região (Open-Meteo), não de uma praia específica.', 'General forecast for the area (Open-Meteo), not for a specific beach.'],
+    'Iniciación': ['Iniciação', 'Beginners'],
+    'Perfeccionamiento': ['Aperfeiçoamento', 'Improvers'],
+    'Clases privadas': ['Aulas particulares', 'Private lessons'],
+    'Grupales': ['Em grupo', 'Group lessons'],
+    'Niños y adultos': ['Crianças e adultos', 'Kids and adults'],
+    'Tabla y traje incluidos': ['Prancha e roupa incluídas', 'Board and wetsuit included'],
+    '5,0 en Google': ['5,0 no Google', '5.0 on Google'],
+    'Elegí la tuya': ['Escolha a sua', 'Pick yours'],
+    'Clases para cada nivel': ['Aulas para cada nível', 'Lessons for every level'],
+    'Desde la primera vez que agarrás una tabla hasta cuando ya querés ir por más. Para chicos y grandes.': ['Da primeira vez que você pega numa prancha até quando já quer ir além. Para pequenos e grandes.', 'From the first time you pick up a board to when you are ready for more. For kids and grown-ups.'],
+    'Nunca surfeaste': ['Nunca surfou', 'Never surfed'],
+    'Tu primera vez en el agua. Aprendés a remar, a leer la espuma y a pararte en la tabla, paso a paso.': ['Sua primeira vez no mar. Você aprende a remar, a ler a espuma e a ficar de pé na prancha, passo a passo.', 'Your first time in the water. You learn to paddle, read the whitewater and stand up on the board, step by step.'],
+    'Para': ['Para', 'For'],
+    'Duración': ['Duração', 'Duration'],
+    'Precio': ['Preço', 'Price'],
+    'A consultar': ['Sob consulta', 'On request'],
+    'Reservar': ['Reservar', 'Book'],
+    'Consultar': ['Perguntar', 'Ask'],
+    'Ya te parás': ['Já fica de pé', 'Already standing'],
+    'Para los que ya se paran y quieren más: tomar olas verdes, girar y elegir mejor qué ola remar.': ['Para quem já fica de pé e quer mais: pegar ondas verdes, fazer curvas e escolher melhor qual onda remar.', 'For those who already stand up and want more: catching green waves, turning and choosing which wave to paddle for.'],
+    'Uno a uno': ['Individual', 'One-on-one'],
+    'Vos y tu instructor, a tu ritmo. Ideal si querés avanzar más rápido o arrancar con más confianza.': ['Você e seu instrutor, no seu ritmo. Ideal para evoluir mais rápido ou começar com mais confiança.', 'You and your instructor, at your own pace. Ideal to progress faster or start with more confidence.'],
+    'En grupo': ['Em grupo', 'In a group'],
+    'Clases grupales': ['Aulas em grupo', 'Group lessons'],
+    'Con amigos, en familia o sumándote a un grupo. Mismo aprendizaje y bastantes más risas.': ['Com amigos, em família ou entrando num grupo. O mesmo aprendizado e bem mais risadas.', 'With friends, with family or joining a group. Same learning, a lot more laughs.'],
+    'Clases para niños:': ['Aulas para crianças:', 'Kids’ lessons:'],
+    'desde los': ['a partir de', 'from age'],
+    'años.': ['anos.', 'and up.'],
+    'Por qué con nosotros': ['Por que com a gente', 'Why with us'],
+    'Surfeá tranquilo': ['Surfe tranquilo', 'Surf with peace of mind'],
+    'Lo único que tenés que traer son ganas (y protector solar).': ['Você só precisa trazer vontade (e protetor solar).', 'All you need to bring is the will (and sunscreen).'],
+    '5,0': ['5,0', '5.0'],
+    'De promedio en 76 reseñas de Google.': ['De média em 76 avaliações no Google.', 'Average across 76 Google reviews.'],
+    'Lo dicen los alumnos, no nosotros.': ['Quem diz são os alunos, não nós.', 'Our students say so, not us.'],
+    'Leer las reseñas': ['Ler as avaliações', 'Read the reviews'],
+    'Instructores que te acompañan': ['Instrutores do seu lado', 'Instructors by your side'],
+    'Te enseñan desde la arena hasta tu primera ola.': ['Ensinam desde a areia até a sua primeira onda.', 'They teach you from the sand to your first wave.'],
+    'Equipo incluido': ['Equipamento incluído', 'Gear included'],
+    'Tabla y traje de neoprene incluidos en la clase. No tenés que comprar ni alquilar nada.': ['Prancha e roupa de neoprene incluídas na aula. Você não precisa comprar nem alugar nada.', 'Board and wetsuit included in the lesson. Nothing to buy or rent.'],
+    'Seguridad primero': ['Segurança em primeiro lugar', 'Safety first'],
+    'Clases pensadas para cada nivel, sin apuros.': ['Aulas pensadas para cada nível, sem pressa.', 'Lessons designed for each level, no rush.'],
+    'Un 5,0 de promedio en 76 reseñas. La mejor carta de presentación que podemos tener.': ['Média 5,0 em 76 avaliações. O nosso melhor cartão de visita.', 'A 5.0 average across 76 reviews. The best introduction we could ask for.'],
+    'El mar lo pone Punta del Este. La tabla y el traje, nosotros.': ['O mar é por conta de Punta del Este. A prancha e a roupa, por nossa conta.', 'Punta del Este brings the sea. We bring the board and wetsuit.'],
+    'Así de fácil': ['Simples assim', 'It’s that easy'],
+    'Reservá en 3 pasos': ['Reserve em 3 passos', 'Book in 3 steps'],
+    'Las reservas y los pagos van por AimHarder, la misma app que ya usan nuestros alumnos.': ['As reservas e os pagamentos são pelo AimHarder, o mesmo app que nossos alunos já usam.', 'Bookings and payments go through AimHarder, the same app our students already use.'],
+    'Elegí tu clase': ['Escolha sua aula', 'Pick your lesson'],
+    'Iniciación, perfeccionamiento, privada o grupal. ¿Dudas? Escribinos por WhatsApp.': ['Iniciação, aperfeiçoamento, particular ou em grupo. Dúvidas? Fale com a gente no WhatsApp.', 'Beginners, improvers, private or group. Questions? Message us on WhatsApp.'],
+    'Reservá y pagá en AimHarder': ['Reserve e pague no AimHarder', 'Book and pay on AimHarder'],
+    'Elegís el día y el horario que te quedan bien y listo, tu lugar queda guardado.': ['Você escolhe o dia e o horário que preferir e pronto: sua vaga fica garantida.', 'Choose the day and time that suit you and you are set: your spot is saved.'],
+    'Vení a la playa': ['Venha para a praia', 'Come to the beach'],
+    'Con malla, toalla y protector. Del resto nos encargamos nosotros.': ['Com roupa de banho, toalha e protetor. Do resto, cuidamos nós.', 'Bring swimwear, a towel and sunscreen. We take care of the rest.'],
+    'Reservar en AimHarder': ['Reservar no AimHarder', 'Book on AimHarder'],
+    'Prefiero WhatsApp': ['Prefiro WhatsApp', 'I prefer WhatsApp'],
+    'Nos vemos en el agua': ['Nos vemos na água', 'See you in the water'],
+    'Punto de encuentro:': ['Ponto de encontro:', 'Meeting point:'],
+    'Horarios': ['Horários', 'Schedule'],
+    '¿Dudas antes de venir?': ['Dúvidas antes de vir?', 'Questions before you come?'],
+    'Escribinos por WhatsApp y te ayudamos a elegir tu clase.': ['Fale com a gente no WhatsApp e ajudamos você a escolher sua aula.', 'Message us on WhatsApp and we will help you pick your lesson.'],
+    'Cómo llegar': ['Como chegar', 'Get directions'],
+    'Antes de venir': ['Antes de vir', 'Before you come'],
+    'Preguntas frecuentes': ['Perguntas frequentes', 'FAQ'],
+    '¿Tengo que saber surfear?': ['Preciso saber surfar?', 'Do I need to know how to surf?'],
+    'No. La clase de iniciación es justamente para los que nunca se subieron a una tabla.': ['Não. A aula de iniciação é justamente para quem nunca subiu numa prancha.', 'No. The beginners’ lesson is made for people who have never been on a board.'],
+    '¿Qué tengo que llevar?': ['O que preciso levar?', 'What should I bring?'],
+    'Malla, toalla y protector solar. La tabla y el traje de neoprene están incluidos.': ['Roupa de banho, toalha e protetor solar. A prancha e a roupa de neoprene estão incluídas.', 'Swimwear, a towel and sunscreen. The board and wetsuit are included.'],
+    '¿Cómo reservo y pago?': ['Como reservo e pago?', 'How do I book and pay?'],
+    'Por AimHarder: elegís la clase, el día y el horario, y pagás ahí mismo. Si tenés dudas, escribinos por WhatsApp.': ['Pelo AimHarder: você escolhe a aula, o dia e o horário, e paga ali mesmo. Se tiver dúvidas, fale com a gente no WhatsApp.', 'Through AimHarder: choose the lesson, day and time, and pay right there. Any questions, message us on WhatsApp.'],
+    '¿Desde qué edad pueden venir los chicos?': ['A partir de que idade as crianças podem vir?', 'From what age can kids join?'],
+    '¿Necesito saber nadar?': ['Preciso saber nadar?', 'Do I need to know how to swim?'],
+    '¿Qué pasa si el mar no está para clase?': ['E se o mar não estiver bom para a aula?', 'What if the sea is not right for a lesson?'],
+    '¿Arrancamos?': ['Bora?', 'Ready?'],
+    'Tu primera ola': ['Sua primeira onda', 'Your first wave'],
+    'te está esperando': ['está te esperando', 'is waiting for you'],
+    'Reservá tu clase en un minuto o escribinos y te ayudamos a elegir.': ['Reserve sua aula em um minuto ou fale com a gente que ajudamos você a escolher.', 'Book your lesson in a minute, or message us and we will help you choose.'],
+    'Escribinos por WhatsApp': ['Fale com a gente no WhatsApp', 'Message us on WhatsApp'],
+    'Escuela de surf en Punta del Este, Uruguay. Clases para niños y adultos.': ['Escola de surf em Punta del Este, Uruguai. Aulas para crianças e adultos.', 'Surf school in Punta del Este, Uruguay. Lessons for kids and adults.'],
+    'Contacto': ['Contato', 'Contact'],
+    'Seguinos': ['Siga a gente', 'Follow us'],
+    'Reservas en AimHarder': ['Reservas no AimHarder', 'Bookings on AimHarder'],
+    'Olas del Este · Escuela de surf': ['Olas del Este · Escola de surf', 'Olas del Este · Surf school'],
+    'Diseño y desarrollo': ['Design e desenvolvimento', 'Design & development'],
+    // Atributos (aria-label, title) y mensajes de WhatsApp
+    'Olas del Este, inicio': ['Olas del Este, início', 'Olas del Este, home'],
+    'Secciones': ['Seções', 'Sections'],
+    '5 de 5 estrellas': ['5 de 5 estrelas', '5 out of 5 stars'],
+    'Mapa de Punta del Este': ['Mapa de Punta del Este', 'Map of Punta del Este'],
+    'Reservar o escribir': ['Reservar ou escrever', 'Book or message'],
+    'Escribir por WhatsApp': ['Escrever no WhatsApp', 'Message on WhatsApp'],
+    'Hola! Quiero info sobre las clases de surf.': ['Olá! Quero informações sobre as aulas de surf.', 'Hi! I would like info about surf lessons.'],
+    'Hola! Quiero info sobre las clases de iniciación.': ['Olá! Quero informações sobre as aulas de iniciação.', 'Hi! I would like info about beginners’ lessons.'],
+    'Hola! Quiero info sobre las clases de perfeccionamiento.': ['Olá! Quero informações sobre as aulas de aperfeiçoamento.', 'Hi! I would like info about improvers’ lessons.'],
+    'Hola! Quiero info sobre las clases privadas.': ['Olá! Quero informações sobre as aulas particulares.', 'Hi! I would like info about private lessons.'],
+    'Hola! Quiero info sobre las clases grupales.': ['Olá! Quero informações sobre as aulas em grupo.', 'Hi! I would like info about group lessons.'],
+    'Hola! Quiero reservar una clase de surf.': ['Olá! Quero reservar uma aula de surf.', 'Hi! I would like to book a surf lesson.'],
+    // Textos que arma el script
+    'Acá se abre la página de reservas de AimHarder de la escuela.': ['Aqui abre a página de reservas da escola no AimHarder.', 'This opens the school’s AimHarder booking page.'],
+    'Acá va el Instagram de la escuela.': ['Aqui vai o Instagram da escola.', 'The school’s Instagram goes here.'],
+    'Actualizado a las {h} h.': ['Atualizado às {h}.', 'Updated at {h}.'],
+    'No pudimos cargar el pronóstico ahora.': ['Não foi possível carregar a previsão agora.', 'Could not load the forecast right now.'],
+    'Olas del Este · Escuela de surf en Punta del Este': ['Olas del Este · Escola de surf em Punta del Este', 'Olas del Este · Surf school in Punta del Este']
+  };
+  var IDIOMAS = { es: { n: -1, html: 'es-UY', num: 'es-UY' }, pt: { n: 0, html: 'pt-BR', num: 'pt-BR' }, en: { n: 1, html: 'en', num: 'en-US' } };
+  var idioma = 'es';
+  function t(es) { var n = IDIOMAS[idioma].n, f = T[es]; return n < 0 || !f ? es : f[n]; }
+
+  // Textos de la página: se guardan una vez en español y se traducen desde ahí.
+  var textos = [], atributos = [];
+  (function juntar(el) {
+    for (var c = el.firstChild; c; c = c.nextSibling) {
+      if (c.nodeType === 3) { if (c.data.trim()) textos.push({ nodo: c, es: c.data }); }
+      else if (c.nodeType === 1 && !/^(SCRIPT|STYLE|svg)$/.test(c.nodeName) && c.getAttribute('translate') !== 'no' && !c.classList.contains('tbd')) juntar(c);
+    }
+  })(document.body);
+  document.querySelectorAll('[aria-label],[title],[data-msg]').forEach(function (el) {
+    ['aria-label', 'title', 'data-msg'].forEach(function (a) { if (el.hasAttribute(a) && T[el.getAttribute(a)]) atributos.push({ el: el, a: a, es: el.getAttribute(a) }); });
+  });
+  var titulo = document.title;
+
+  // Botones de idioma (el elegido se recuerda en este navegador; también ?lang=pt o ?lang=en)
+  var botones = document.querySelectorAll('[data-idioma]');
+  function ponerIdioma(l) {
+    if (!IDIOMAS[l]) l = 'es';
+    idioma = l;
+    document.documentElement.lang = IDIOMAS[l].html;
+    document.title = t(titulo);
+    textos.forEach(function (x) {
+      var m = x.es.match(/^(\s*)([\s\S]*?)(\s*)$/);
+      x.nodo.data = m[1] + t(m[2]) + m[3];
+    });
+    atributos.forEach(function (x) { x.el.setAttribute(x.a, t(x.es)); });
+    botones.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-idioma') === l)); });
+    enlacesWa();
+    pintarMar();
+    try { localStorage.setItem('ode-idioma', l); } catch (e) {}
+  }
+  botones.forEach(function (b) { b.addEventListener('click', function () { ponerIdioma(b.getAttribute('data-idioma')); }); });
+
   var aviso = document.getElementById('aviso'), reloj;
   function avisar(html) {
     aviso.innerHTML = html;
@@ -675,20 +843,22 @@ svg.i.lleno{fill:currentColor;stroke:none}
     if (AIMHARDER) { a.href = AIMHARDER; a.target = '_blank'; a.rel = 'noopener'; return; }
     a.addEventListener('click', function (e) {
       e.preventDefault();
-      avisar('Acá se abre la página de reservas de AimHarder de la escuela. <span class="tbd">[completar: link]</span>');
+      avisar(t('Acá se abre la página de reservas de AimHarder de la escuela.') + ' <span class="tbd">[completar: link]</span>');
     });
   });
 
-  document.querySelectorAll('[data-wa]').forEach(function (a) {
-    a.href = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(a.getAttribute('data-msg') || 'Hola!');
-    a.target = '_blank'; a.rel = 'noopener';
-  });
+  function enlacesWa() {
+    document.querySelectorAll('[data-wa]').forEach(function (a) {
+      a.href = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(a.getAttribute('data-msg') || 'Hola!');
+      a.target = '_blank'; a.rel = 'noopener';
+    });
+  }
 
   document.querySelectorAll('[data-insta]').forEach(function (a) {
     if (INSTAGRAM) { a.href = 'https://www.instagram.com/' + INSTAGRAM + '/'; a.target = '_blank'; a.rel = 'noopener'; return; }
     a.addEventListener('click', function (e) {
       e.preventDefault();
-      avisar('Acá va el Instagram de la escuela. <span class="tbd">[completar: @usuario]</span>');
+      avisar(t('Acá va el Instagram de la escuela.') + ' <span class="tbd">[completar: @usuario]</span>');
     });
   });
 
@@ -706,9 +876,23 @@ svg.i.lleno{fill:currentColor;stroke:none}
   // Puntos frente a Punta del Este (el marino necesita un punto en el agua).
   var MAR = 'https://marine-api.open-meteo.com/v1/marine?latitude=-34.95&longitude=-54.88&current=wave_height,wave_period,sea_surface_temperature&timezone=America%2FMontevideo';
   var CLIMA = 'https://api.open-meteo.com/v1/forecast?latitude=-34.95&longitude=-54.92&current=wind_speed_10m,wind_direction_10m&timezone=America%2FMontevideo';
+  var mar = null; // null: cargando · false: falló · {m, w}: datos
   function campo(n) { return document.querySelector('[data-m="' + n + '"]'); }
-  function num(v, dec) { return v.toLocaleString('es-UY', { minimumFractionDigits: dec, maximumFractionDigits: dec }); }
-  function rumbo(g) { return ['N', 'NE', 'E', 'SE', 'S', 'SO', 'O', 'NO'][Math.round(g / 45) % 8]; }
+  function num(v, dec) { return v.toLocaleString(IDIOMAS[idioma].num, { minimumFractionDigits: dec, maximumFractionDigits: dec }); }
+  function rumbo(g) {
+    var r = idioma === 'en' ? ['N', 'NE', 'E', 'SE', 'S', 'SW', 'W', 'NW'] : ['N', 'NE', 'E', 'SE', 'S', 'SO', 'O', 'NO'];
+    return r[Math.round(g / 45) % 8];
+  }
+  function pintarMar() {
+    if (mar === null) return;
+    if (mar === false) { campo('hora').textContent = t('No pudimos cargar el pronóstico ahora.'); return; }
+    var m = mar.m, w = mar.w;
+    if (m.wave_height != null) campo('olas').innerHTML = num(m.wave_height, 1) + '<small>m</small>';
+    if (m.wave_period != null) campo('periodo').innerHTML = Math.round(m.wave_period) + '<small>s</small>';
+    if (w.wind_speed_10m != null) campo('viento').innerHTML = Math.round(w.wind_speed_10m) + '<small>km/h ' + rumbo(w.wind_direction_10m) + '</small>';
+    if (m.sea_surface_temperature != null) campo('agua').innerHTML = Math.round(m.sea_surface_temperature) + '<small>°C</small>';
+    campo('hora').textContent = t('Actualizado a las {h} h.').replace('{h}', String(m.time).slice(11, 16));
+  }
   function json(url) {
     var c = 'AbortController' in window ? new AbortController() : null;
     if (c) setTimeout(function () { c.abort(); }, 8000);
@@ -716,16 +900,13 @@ svg.i.lleno{fill:currentColor;stroke:none}
   }
   if (window.fetch) {
     Promise.all([json(MAR), json(CLIMA)]).then(function (d) {
-      var m = d[0].current, w = d[1].current;
-      if (m.wave_height != null) campo('olas').innerHTML = num(m.wave_height, 1) + '<small>m</small>';
-      if (m.wave_period != null) campo('periodo').innerHTML = Math.round(m.wave_period) + '<small>s</small>';
-      if (w.wind_speed_10m != null) campo('viento').innerHTML = Math.round(w.wind_speed_10m) + '<small>km/h ' + rumbo(w.wind_direction_10m) + '</small>';
-      if (m.sea_surface_temperature != null) campo('agua').innerHTML = Math.round(m.sea_surface_temperature) + '<small>°C</small>';
-      campo('hora').textContent = 'Actualizado a las ' + String(m.time).slice(11, 16) + ' h.';
-    }).catch(function () {
-      campo('hora').textContent = 'No pudimos cargar el pronóstico ahora.';
-    });
+      mar = { m: d[0].current, w: d[1].current }; pintarMar();
+    }).catch(function () { mar = false; pintarMar(); });
   }
+
+  var pedido = (location.search.match(/[?&]lang=(es|pt|en)\b/) || [])[1], guardado;
+  try { guardado = localStorage.getItem('ode-idioma'); } catch (e) {}
+  ponerIdioma(pedido || guardado || 'es');
 
   // Cabecera: se vuelve sólida al dejar el cielo.
   var topo = document.getElementById('topo');
