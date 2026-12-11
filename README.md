@@ -28,6 +28,7 @@ estático). Ninguna se indexa: `noindex, nofollow` en cada página, `X-Robots-Ta
 | `/dj-dadicool/` | DJ Dadicool (París e Île-de-France) · landing de casamientos en francés para anuncios + demo de WhatsApp | Un solo HTML (`sites/dj-dadicool`) |
 | `/the-paris-photographer/` | The Paris Photographer (París 16e) · presentación en inglés del asistente de WhatsApp e Instagram, con demo de 5 escenarios | Un solo HTML (`sites/the-paris-photographer`) |
 | `/pepe-pena/` | Pepe Peña · arquitecto en La Barra (Punta del Este) · web de obras con contacto por WhatsApp | Un solo HTML (`sites/pepe-pena`) |
+| `/olas-del-este/` | Olas del Este · escuela de surf en Punta del Este · web que lleva a reservar en AimHarder y a WhatsApp | Un solo HTML (`sites/olas-del-este`) |
 
 ## Dónde está
 

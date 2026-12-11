@@ -1,0 +1,749 @@
+<!doctype html>
+<html lang="es-UY">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Olas del Este · Escuela de surf en Punta del Este</title>
+<meta name="description" content="Clases de surf en Punta del Este para niños y adultos: iniciación, perfeccionamiento, privadas y grupales. Tabla y traje incluidos. 5,0 en Google.">
+<link rel="canonical" href="__ORIGIN__/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_UY">
+<meta property="og:site_name" content="Olas del Este">
+<meta property="og:title" content="Olas del Este · Escuela de surf en Punta del Este">
+<meta property="og:description" content="Vení a pararte en tu primera ola. Clases para niños y adultos, con tabla y traje incluidos.">
+<meta property="og:url" content="__ORIGIN__/">
+<meta property="og:image" content="__ORIGIN__/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#cdeef0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2308303d'/%3E%3Ccircle cx='42' cy='26' r='10' fill='%23ff8a5b'/%3E%3Cpath d='M6 44c8-10 16-10 22-3s14 7 22-3 8-2 8-2v28H6z' fill='%2333b5b8'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:'Anton';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/anton-latin.woff2) format('woff2')}
+@font-face{font-family:'DM Sans';font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/dm-sans-latin.woff2) format('woff2')}
+@font-face{font-family:'Caveat';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/caveat-latin.woff2) format('woff2')}
+
+/* El mar de Punta del Este al amanecer: turquesa, azul profundo, arena y el sol que sale por el Este. */
+:root{
+  --abismo:#08303d; --hondo:#0c5568; --mar:#1a8796; --turquesa:#33b5b8; --espuma:#e6f6f4; --cielo:#cdeef0;
+  --arena:#f4e7cd; --arena2:#ead6ae; --arena3:#fbf5e8; --tinta:#0b2a33; --tinta2:#3d5960; --mudo:#6b7f83;
+  --sol:#ff8a5b; --coral:#dc4b22; --coral-osc:#b93c18; --wa:#1d9b52; --wa-osc:#167c41;
+  --display:'Anton',Impact,'Arial Narrow',sans-serif; --sans:'DM Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif; --mano:'Caveat','Segoe Print',cursive;
+  --sombra:0 1px 2px rgba(8,48,61,.06),0 12px 32px rgba(8,48,61,.10);
+  --barra:76px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--arena);color:var(--tinta);font:400 16.5px/1.6 var(--sans);-webkit-font-smoothing:antialiased;padding-bottom:calc(var(--barra) + env(safe-area-inset-bottom))}
+h1,h2,h3,p,ul,figure{margin:0}
+ul{padding:0;list-style:none}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;color:inherit}
+svg.i{width:1.2em;height:1.2em;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}
+svg.i.lleno{fill:currentColor;stroke:none}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:8px}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--abismo);color:#fff;padding:8px 14px;border-radius:8px;z-index:100}
+.skip:focus{left:8px}
+
+/* Lo que falta completar con datos reales: bien visible para la reunión. */
+.tbd{display:inline;background:#fff1a8;color:#5c4500;border:1.5px dashed #d9b21f;border-radius:6px;padding:0 .35em;font-weight:600;font-size:.88em;white-space:normal;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+
+/* Faja de demo */
+.faja{background:var(--abismo);color:#d9eef0;font-size:13px;line-height:1.35}
+.faja .wrap{display:flex;gap:10px;align-items:center;justify-content:center;padding-top:7px;padding-bottom:7px;text-align:center}
+.faja b{flex:none;background:var(--sol);color:#2b1205;font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding:4px 8px;border-radius:999px}
+
+/* Botones */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;border:0;border-radius:999px;padding:14px 24px;min-height:52px;font-weight:700;font-size:16px;line-height:1.1;text-decoration:none;cursor:pointer;transition:background .15s,transform .15s,box-shadow .15s;white-space:nowrap}
+.btn:active{transform:translateY(1px)}
+.btn-reserva{background:var(--coral);color:#fff;box-shadow:0 6px 18px rgba(220,75,34,.32)}
+.btn-reserva:hover{background:var(--coral-osc)}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:0 6px 18px rgba(29,155,82,.28)}
+.btn-wa:hover{background:var(--wa-osc)}
+.btn-claro{background:#fff;color:var(--abismo)}
+.btn-claro:hover{background:var(--espuma)}
+.btn-linea{background:transparent;color:var(--abismo);border:2px solid currentColor}
+.btn-linea:hover{background:var(--abismo);color:#fff}
+.btn-chico{min-height:44px;padding:10px 18px;font-size:15px}
+
+/* Cabecera: transparente sobre el cielo, arena al bajar */
+.topo{position:sticky;top:0;z-index:30;margin-bottom:-68px;transition:background .25s,box-shadow .25s}
+.topo.solida{background:rgba(251,245,232,.93);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);box-shadow:0 1px 0 rgba(8,48,61,.08)}
+.topo-in{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--abismo)}
+.marca svg{width:34px;height:34px;flex:none}
+.marca span{font:400 22px/1 var(--display);letter-spacing:.03em;text-transform:uppercase}
+.topo nav{display:flex;align-items:center;gap:26px;font-weight:600;font-size:15px}
+.topo nav a:not(.btn){text-decoration:none;color:var(--abismo)}
+.topo nav a:not(.btn):hover{color:var(--coral)}
+@media (max-width:860px){.topo nav a:not(.btn){display:none}}
+
+/* ───────── Portada ───────── */
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#bfe7ee 0%,#dff1ea 34%,#ffe6c8 68%,#ffc99f 100%);padding-top:68px}
+.gaviotas{position:absolute;top:210px;right:3%;width:64px;color:rgba(8,48,61,.55);animation:vuelo 14s ease-in-out infinite alternate}
+@keyframes vuelo{to{transform:translate(-40px,14px)}}
+.hero-txt{position:relative;z-index:3;padding-top:clamp(28px,6vh,70px);padding-bottom:clamp(36px,6vh,64px)}
+.ubic{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--hondo)}
+.ubic svg{width:16px;height:16px}
+.titulo{position:relative;margin-top:10px;line-height:1;color:var(--abismo);width:max-content;max-width:100%}
+.titulo .grande{display:block;font:400 clamp(132px,40vw,248px)/.84 var(--display);letter-spacing:.01em;text-transform:uppercase}
+.titulo .mano{position:absolute;right:-.12em;bottom:-.34em;font:600 clamp(54px,15vw,98px)/1 var(--mano);color:var(--coral);transform:rotate(-7deg);white-space:nowrap;text-shadow:0 2px 0 rgba(255,255,255,.55)}
+.frase{margin-top:clamp(30px,5vh,46px);font-size:clamp(23px,5.6vw,34px);font-weight:700;line-height:1.15;letter-spacing:-.015em;color:var(--abismo);max-width:20ch;text-wrap:balance}
+.sub{margin-top:10px;font-size:clamp(16.5px,2vw,18.5px);color:var(--tinta2);max-width:40ch}
+.acciones{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.nota{display:flex;align-items:center;gap:10px;margin-top:20px;font-size:14.5px;font-weight:600;color:var(--abismo)}
+.estrellas{display:inline-flex;gap:1px;color:#f2a516}
+.estrellas svg{width:17px;height:17px}
+.solo-pc{display:inline}
+@media (max-width:520px){
+  .faja{font-size:12px}
+  .hero-txt{padding-top:16px;padding-bottom:78px}
+  .titulo .grande{font-size:36vw}
+  .titulo .mano{font-size:14vw}
+  .frase{margin-top:24px;font-size:25px}
+  .sub{font-size:15.5px;margin-top:8px}
+  .acciones{margin-top:18px;gap:10px}
+  .hero .acciones .btn{flex:1 1 0;padding:12px 10px;font-size:15.5px}
+  .solo-pc{display:none}
+  .nota{margin-top:14px;font-size:14px}
+  .mar{height:190px}
+}
+
+/* El mar: el sol sale detrás del agua, tres capas de olas, el reflejo y la espuma sobre la arena */
+.mar{position:relative;height:clamp(220px,34vh,340px)}
+.agua{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,#45bdbd 0%,#1f8f9c 28%,#0f6476 62%,#0b4e60 100%)}
+.sol{position:absolute;z-index:0;right:9%;top:0;width:clamp(150px,36vw,280px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 50% 45%,#ffd49a 0%,#ffa56f 46%,#ff8a5b 70%);box-shadow:0 0 80px 30px rgba(255,166,112,.45);transform:translateY(-58%);animation:amanecer 2.6s cubic-bezier(.2,.7,.2,1) both}
+@keyframes amanecer{from{transform:translateY(-8%)}to{transform:translateY(-58%)}}
+.ola{position:absolute;left:0;right:0;z-index:2;background-repeat:repeat-x;background-size:var(--w) 100%;animation:deriva var(--t) linear infinite}
+@keyframes deriva{from{background-position-x:0}to{background-position-x:var(--w)}}
+.ola-1{top:-26px;height:46px;--w:560px;--t:30s;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 100' preserveAspectRatio='none'%3E%3Cpath d='M0 50C100 20 300 20 400 50S700 80 800 50V100H0Z' fill='%238fd8d2'/%3E%3C/svg%3E")}
+.ola-2{top:-12px;height:42px;--w:860px;--t:22s;animation-direction:reverse;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 100' preserveAspectRatio='none'%3E%3Cpath d='M0 50C100 20 300 20 400 50S700 80 800 50V100H0Z' fill='%2345bdbd'/%3E%3C/svg%3E")}
+.ola-3{top:34%;height:34px;--w:700px;--t:16s;opacity:.55;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 100' preserveAspectRatio='none'%3E%3Cpath d='M0 50C100 20 300 20 400 50S700 80 800 50' fill='none' stroke='%23bff0ea' stroke-width='5'/%3E%3C/svg%3E")}
+.ola-4{top:58%;height:30px;--w:520px;--t:12s;opacity:.4;animation-direction:reverse;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 100' preserveAspectRatio='none'%3E%3Cpath d='M0 50C100 20 300 20 400 50S700 80 800 50' fill='none' stroke='%23bff0ea' stroke-width='6'/%3E%3C/svg%3E")}
+.surfista{position:absolute;z-index:3;top:-58px;right:calc(9% + clamp(150px,36vw,280px) * .62);width:clamp(62px,13vw,96px);color:var(--abismo);animation:balanceo 4.5s ease-in-out infinite alternate}
+@keyframes balanceo{from{transform:translate(0,0) rotate(-2deg)}to{transform:translate(-14px,5px) rotate(2deg)}}
+@media (min-width:760px){.gaviotas{top:120px;right:6%;width:120px}}
+@media (min-width:1000px){.sol,.brillo{width:380px;right:11%}.surfista{right:calc(11% + 165px);top:-66px}}
+.brillo{position:absolute;z-index:2;right:9%;top:8px;width:clamp(150px,36vw,280px);display:flex;flex-direction:column;align-items:center;gap:9px}
+.brillo i{display:block;height:3px;border-radius:3px;background:rgba(255,214,170,.85);animation:titila 3.2s ease-in-out infinite}
+.brillo i:nth-child(1){width:70%}.brillo i:nth-child(2){width:52%;animation-delay:-.8s}.brillo i:nth-child(3){width:38%;animation-delay:-1.6s}.brillo i:nth-child(4){width:24%;animation-delay:-2.4s}.brillo i:nth-child(5){width:14%;animation-delay:-.4s}
+@keyframes titila{0%,100%{opacity:.25;transform:scaleX(.8)}50%{opacity:1;transform:scaleX(1)}}
+.espuma{bottom:30px;height:46px;--w:1100px;--t:40s;z-index:3;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 100' preserveAspectRatio='none'%3E%3Cpath d='M0 40C120 10 280 10 400 40S680 70 800 40V100H0Z' fill='%23ffffff' fill-opacity='.92'/%3E%3C/svg%3E");animation:deriva var(--t) linear infinite,orilla 5s ease-in-out infinite alternate}
+@keyframes orilla{from{transform:translateY(8px)}to{transform:translateY(-8px)}}
+.playa{bottom:-1px;height:62px;--w:1100px;--t:0s;z-index:4;animation:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 100' preserveAspectRatio='none'%3E%3Cpath d='M0 40C120 10 280 10 400 40S680 70 800 40V100H0Z' fill='%23f4e7cd'/%3E%3C/svg%3E")}
+
+/* Entrada */
+.entra{opacity:0;transform:translateY(16px);animation:entra .9s cubic-bezier(.2,.7,.2,1) forwards}
+.entra:nth-child(2){animation-delay:.12s}.entra:nth-child(3){animation-delay:.3s}.entra:nth-child(4){animation-delay:.42s}.entra:nth-child(5){animation-delay:.54s}.entra:nth-child(6){animation-delay:.66s}
+.titulo .mano{opacity:0;animation:firma .9s .75s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes entra{to{opacity:1;transform:none}}
+@keyframes firma{from{opacity:0;transform:rotate(-7deg) translateY(12px) scale(.92)}to{opacity:1;transform:rotate(-7deg)}}
+
+/* El mar ahora: datos en vivo de Open-Meteo */
+.ahora{padding:8px 0 34px}
+.ahora-card{display:grid;grid-template-columns:1fr;gap:18px;background:var(--arena3);border:1px solid var(--arena2);border-radius:24px;padding:22px 20px;box-shadow:var(--sombra)}
+@media (min-width:900px){.ahora-card{grid-template-columns:.9fr 2fr;align-items:center;padding:26px 30px}}
+.vivo{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--coral)}
+.vivo i{width:9px;height:9px;border-radius:50%;background:var(--coral);box-shadow:0 0 0 0 rgba(220,75,34,.5);animation:late 1.8s ease-out infinite}
+@keyframes late{to{box-shadow:0 0 0 10px rgba(220,75,34,0)}}
+.ahora h2{margin-top:6px;font:400 30px/1 var(--display);text-transform:uppercase;letter-spacing:.015em;color:var(--abismo)}
+.ahora-datos{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:0}
+@media (min-width:600px){.ahora-datos{grid-template-columns:repeat(4,1fr)}}
+.ahora-datos div{background:var(--espuma);border-radius:16px;padding:14px 14px 12px}
+.ahora-datos dt{display:flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--hondo)}
+.ahora-datos dt svg{width:16px;height:16px}
+.ahora-datos dd{margin:6px 0 0;font:400 34px/1 var(--display);color:var(--abismo)}
+.ahora-datos dd small{font:600 15px/1 var(--sans);color:var(--tinta2);margin-left:3px}
+.ahora-pie{grid-column:1/-1;font-size:13px;color:var(--mudo)}
+@media (min-width:900px){.ahora-pie{margin-top:-4px}}
+
+/* Cinta */
+.cinta{background:var(--abismo);color:var(--espuma);overflow:hidden;white-space:nowrap;padding:14px 0}
+.cinta-in{display:inline-flex;animation:cinta 38s linear infinite}
+.cinta span{display:inline-flex;align-items:center;gap:22px;padding-right:22px;font:400 19px/1 var(--display);letter-spacing:.07em;text-transform:uppercase}
+.cinta span::after{content:'';width:9px;height:9px;border-radius:50%;background:var(--sol)}
+@keyframes cinta{to{transform:translateX(-50%)}}
+
+/* Secciones */
+.seccion{padding:clamp(64px,10vw,112px) 0}
+.cabeza{max-width:640px;margin-bottom:clamp(30px,5vw,48px)}
+.antetitulo{font:600 26px/1 var(--mano);color:var(--coral);margin-bottom:6px}
+.seccion h2{font:400 clamp(42px,8vw,72px)/.95 var(--display);text-transform:uppercase;letter-spacing:.01em;color:var(--abismo)}
+.cabeza p{margin-top:14px;font-size:17.5px;color:var(--tinta2)}
+
+/* Clases */
+.clases{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:18px}
+.clase{display:flex;flex-direction:column;background:var(--arena3);border-radius:22px;overflow:hidden;box-shadow:var(--sombra);transition:transform .2s,box-shadow .2s}
+.clase:hover{transform:translateY(-4px);box-shadow:0 1px 2px rgba(8,48,61,.06),0 20px 44px rgba(8,48,61,.14)}
+.clase-arte{position:relative;height:132px;overflow:hidden}
+.clase-arte svg{position:absolute;inset:0;width:100%;height:100%}
+.nivel{position:absolute;left:16px;top:14px;background:rgba(255,255,255,.9);color:var(--abismo);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border-radius:999px}
+.clase-txt{display:flex;flex-direction:column;flex:1;padding:20px 20px 22px}
+.clase h3{font:400 30px/1 var(--display);text-transform:uppercase;letter-spacing:.015em;color:var(--abismo)}
+.clase p{margin-top:10px;color:var(--tinta2);font-size:15.5px}
+.datos{margin:16px 0 18px;border-top:1px solid var(--arena2)}
+.datos li{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px solid var(--arena2);font-size:14.5px}
+.datos li span:first-child{color:var(--mudo)}
+.datos li span:last-child{font-weight:700;text-align:right}
+.clase-acc{display:flex;gap:8px;margin-top:auto}
+.clase-acc .btn{flex:1;min-height:46px;padding:10px 14px;font-size:14.5px}
+.ninos{display:flex;gap:14px;align-items:flex-start;margin-top:22px;padding:18px 20px;background:var(--espuma);border-radius:18px;color:var(--abismo);font-size:15.5px}
+.ninos svg{width:28px;height:28px;color:var(--mar)}
+
+/* Por qué */
+.porque{background:var(--abismo);color:var(--espuma);position:relative}
+.porque h2{color:#fff}
+.porque .cabeza p{color:#a9cdd2}
+.porque-grid{display:grid;grid-template-columns:1fr;gap:16px}
+@media (min-width:900px){.porque-grid{grid-template-columns:1.05fr 1fr}}
+.nota-google{position:relative;overflow:hidden;background:linear-gradient(160deg,#0f6476,#0b4e60);border-radius:24px;padding:28px 26px 26px}
+.nota-google .cinco{font:400 clamp(110px,26vw,168px)/.85 var(--display);color:#fff;letter-spacing:-.01em}
+.nota-google .estrellas svg{width:28px;height:28px}
+.nota-google p{margin:12px 0 22px;font-size:18px;color:#d7eef0;max-width:30ch}
+.nota-google p b{color:#fff}
+.nota-google .sol-chico{position:absolute;right:-40px;top:-40px;width:170px;height:170px;border-radius:50%;background:radial-gradient(circle,#ffb27f,#ff8a5b 70%);opacity:.9}
+.razones{display:grid;grid-template-columns:1fr;gap:12px}
+@media (min-width:600px){.razones{grid-template-columns:1fr 1fr}}
+.razon{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:22px 20px}
+.razon .ic{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:var(--turquesa);color:var(--abismo);margin-bottom:14px}
+.razon .ic svg{width:24px;height:24px}
+.razon h3{font-size:19px;font-weight:700;color:#fff;line-height:1.2}
+.razon p{margin-top:6px;color:#b6d6da;font-size:15.5px}
+.razon .tbd{background:#fff1a8}
+.frase-mar{margin-top:clamp(40px,6vw,64px);font:600 clamp(30px,6vw,48px)/1.1 var(--mano);color:var(--sol);text-align:center}
+
+/* Cómo reservar */
+.pasos{display:grid;grid-template-columns:1fr;gap:14px;counter-reset:paso}
+@media (min-width:760px){.pasos{grid-template-columns:repeat(3,1fr)}}
+.paso{position:relative;background:var(--arena3);border-radius:20px;padding:24px 22px 22px 22px;box-shadow:var(--sombra)}
+.paso::before{counter-increment:paso;content:counter(paso);display:block;font:400 54px/1 var(--display);color:var(--turquesa);margin-bottom:8px}
+.paso h3{font-size:19px;font-weight:700;color:var(--abismo)}
+.paso p{margin-top:6px;color:var(--tinta2);font-size:15.5px}
+.reservar-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+
+/* Dónde */
+.donde{background:var(--espuma)}
+.donde-grid{display:grid;grid-template-columns:1fr;gap:20px;align-items:stretch}
+@media (min-width:900px){.donde-grid{grid-template-columns:1fr 1.3fr}}
+.donde-info{display:flex;flex-direction:column;gap:14px}
+.dato{display:flex;gap:14px;align-items:flex-start;background:#fff;border-radius:18px;padding:18px 18px}
+.dato svg{width:24px;height:24px;color:var(--mar);margin-top:2px}
+.dato b{display:block;color:var(--abismo);font-size:16.5px}
+.dato span{color:var(--tinta2);font-size:15.5px}
+.mapa{position:relative;min-height:340px;border-radius:24px;overflow:hidden;background:#cfe7e6;box-shadow:var(--sombra)}
+.mapa iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.mapa .tbd{position:absolute;left:14px;top:14px;z-index:2;font-size:13px;padding:5px 9px;box-shadow:0 4px 14px rgba(0,0,0,.12)}
+
+/* Preguntas */
+.faq-lista{max-width:820px}
+.faq-lista details{background:var(--arena3);border-radius:18px;margin-bottom:10px;box-shadow:0 1px 2px rgba(8,48,61,.05)}
+.faq-lista summary{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 20px;cursor:pointer;list-style:none;font-weight:700;font-size:17px;color:var(--abismo)}
+.faq-lista summary::-webkit-details-marker{display:none}
+.faq-lista summary::after{content:'+';flex:none;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--espuma);color:var(--hondo);font-size:22px;font-weight:600;line-height:1;transition:transform .2s}
+.faq-lista details[open] summary::after{transform:rotate(45deg);background:var(--turquesa);color:#fff}
+.faq-lista details p{padding:0 20px 20px;color:var(--tinta2);font-size:16px}
+.faq{padding-bottom:clamp(40px,6vw,64px)}
+
+/* Cierre */
+.cierre{position:relative;background:linear-gradient(180deg,var(--arena) 0%,#ffd9b3 100%);text-align:center;overflow:hidden}
+.cierre h2{font-size:clamp(52px,12vw,110px)}
+.cierre p{margin:14px auto 0;font-size:18.5px;color:var(--tinta2);max-width:34ch}
+.cierre .acciones{justify-content:center}
+
+/* Pie */
+.pie{background:var(--abismo);color:#b6d6da;padding:56px 0 28px;font-size:15.5px}
+.pie-grid{display:grid;grid-template-columns:1fr;gap:30px}
+@media (min-width:760px){.pie-grid{grid-template-columns:1.3fr 1fr 1fr 1fr}}
+.pie .marca{color:#fff}
+.pie h4{margin:0 0 10px;color:#fff;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+.pie li{margin-bottom:8px}
+.pie a{color:#e6f6f4;text-decoration:none}
+.pie a:hover{color:var(--sol)}
+.pie .linea{display:inline-flex;gap:8px;align-items:center}
+.pie .lema{margin-top:12px;max-width:30ch}
+.credito{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center;margin-top:40px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12);font-size:13.5px}
+.crow{display:inline-flex;align-items:center;gap:8px;opacity:.8}
+.crow img{filter:invert(1)}
+
+/* Barra fija: reservar en AimHarder + WhatsApp */
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:40;transition:transform .35s cubic-bezier(.2,.7,.2,1),opacity .35s;display:flex;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(251,245,232,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 -6px 24px rgba(8,48,61,.12)}
+.barra .btn-reserva{flex:1;min-height:54px}
+.barra .btn-wa{flex:none;width:54px;min-height:54px;padding:0}
+.barra .btn-wa svg{width:28px;height:28px}
+.barra .btn-wa span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (min-width:900px){
+  body{padding-bottom:0}
+  .barra{left:auto;right:22px;bottom:22px;padding:0;background:none;backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:none;align-items:center}
+  .barra .btn-reserva{flex:none;padding:14px 26px}
+  .barra .btn-wa{width:60px;min-height:60px}
+}
+
+.barra.oculta{transform:translateY(120%);opacity:0;pointer-events:none}
+
+/* Aviso */
+.aviso{position:fixed;left:50%;bottom:calc(var(--barra) + 18px + env(safe-area-inset-bottom));z-index:50;width:min(92vw,440px);transform:translate(-50%,20px);opacity:0;pointer-events:none;background:var(--abismo);color:#fff;border-radius:16px;padding:14px 18px;font-size:15px;box-shadow:0 14px 40px rgba(0,0,0,.25);transition:opacity .25s,transform .25s}
+.aviso.ve{opacity:1;transform:translate(-50%,0)}
+.aviso .tbd{background:#fff1a8}
+@media (min-width:900px){.aviso{bottom:100px}}
+
+/* Al aparecer */
+.sube{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.sube.ve{opacity:1;transform:none}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  html{scroll-behavior:auto}
+  .sube{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#clases">Ir al contenido</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.04 21.5h-.01a9.4 9.4 0 0 1-4.8-1.31l-.34-.2-3.57.94.95-3.48-.22-.36a9.43 9.43 0 1 1 8 4.41zm8.02-17.45A11.27 11.27 0 0 0 12.04.72C5.79.72.7 5.8.7 12.05c0 2 .52 3.95 1.52 5.67L.6 23.6l6.02-1.58a11.3 11.3 0 0 0 5.42 1.38h.01c6.25 0 11.33-5.08 11.34-11.33a11.27 11.27 0 0 0-3.33-8.02z"/></symbol>
+  <symbol id="i-estrella" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.6l2.9 5.9 6.5.95-4.7 4.58 1.1 6.47L12 17.45 6.2 20.5l1.1-6.47L2.6 9.45l6.5-.95z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+  <symbol id="i-reloj" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-insta" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 6.5 12 13l8.5-6.5"/></symbol>
+  <symbol id="i-calendario" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4M9 14.5l2 2 4-4"/></symbol>
+  <symbol id="i-instructor" viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="3"/><path d="M5.5 21v-2.5A4.5 4.5 0 0 1 10 14h4a4.5 4.5 0 0 1 4.5 4.5V21"/><path d="M9 14l3 3 3-3"/></symbol>
+  <symbol id="i-tabla" viewBox="0 0 24 24"><g transform="rotate(40 12 12)"><path d="M12 .8c2.3 2.9 3.1 7.4 3.1 11.2 0 4.8-1.4 8.1-3.1 9.2-1.7-1.1-3.1-4.4-3.1-9.2C8.9 8.2 9.7 3.7 12 .8z"/><path d="M12 4.5v13.5"/><path d="M12 17.6l-2.6 2.6"/></g></symbol>
+  <symbol id="i-escudo" viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6z"/><path d="M8.7 12l2.2 2.2 4.4-4.4"/></symbol>
+  <symbol id="i-chicos" viewBox="0 0 24 24"><circle cx="8" cy="6" r="2.5"/><circle cx="16.5" cy="9" r="2"/><path d="M4 20v-3.5A3.5 3.5 0 0 1 7.5 13h1A3.5 3.5 0 0 1 12 16.5V20M13.5 20v-2.5a3 3 0 0 1 3-3 3 3 0 0 1 3 3V20"/></symbol>
+  <symbol id="i-ola" viewBox="0 0 24 24"><path d="M2 15c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2M2 19.5c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2M7 10.5C7 6.5 10 4 13.5 4 16 4 17.5 5.5 18 7c-1.6-.8-4 0-4 2.5"/></symbol>
+  <symbol id="i-viento" viewBox="0 0 24 24"><path d="M3 8h10.5a2.5 2.5 0 1 0-2.5-2.5M3 12h15.5a2.5 2.5 0 1 1-2.5 2.5M3 16h8"/></symbol>
+  <symbol id="i-termo" viewBox="0 0 24 24"><path d="M14 14.8V5a2 2 0 0 0-4 0v9.8a4 4 0 1 0 4 0z"/><path d="M12 9v7"/></symbol>
+  <symbol id="i-flecha" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+</svg>
+
+<div class="faja"><div class="wrap"><b>Demo</b><span>Propuesta para Olas del Este · lo marcado <span class="tbd">[completar]</span> va con datos reales</span></div></div>
+
+<header class="topo" id="topo">
+  <div class="wrap topo-in">
+    <a class="marca" href="#inicio" aria-label="Olas del Este, inicio">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#08303d"/><circle cx="26" cy="16" r="6.5" fill="#ff8a5b"/><path d="M4 28c5-6.5 10-6.5 14-2s9 4.5 14-2 4-1.5 4-1.5V40H4z" fill="#33b5b8"/></svg>
+      <span>Olas del Este</span>
+    </a>
+    <nav aria-label="Secciones">
+      <a href="#clases">Clases</a>
+      <a href="#por-que">Por qué nosotros</a>
+      <a href="#donde">Dónde estamos</a>
+      <a class="btn btn-reserva btn-chico" href="#" data-reservar>Reservar clase</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <svg class="gaviotas" viewBox="0 0 120 50" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M8 22c4-5 8-5 11 0 3-5 7-5 11 0"/><path d="M54 10c3-4 6-4 8.5 0 2.5-4 5.5-4 8.5 0"/><path d="M88 32c2.4-3 4.8-3 6.8 0 2-3 4.4-3 6.8 0"/></svg>
+
+    <div class="wrap hero-txt">
+      <p class="ubic entra"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg>Escuela de surf · Punta del Este</p>
+      <h1 class="titulo entra"><span class="grande">Olas</span><span class="mano">del Este</span></h1>
+      <p class="frase entra">Vení a pararte en tu primera ola.</p>
+      <p class="sub entra">Clases de surf para niños y adultos en Punta del Este. La tabla y el traje los ponemos nosotros.</p>
+      <div class="acciones entra" id="hero-acc">
+        <a class="btn btn-reserva" href="#" data-reservar><svg class="i" aria-hidden="true"><use href="#i-calendario"/></svg>Reservar clase</a>
+        <a class="btn btn-wa" href="#" data-wa data-msg="Hola! Quiero info sobre las clases de surf."><svg class="i lleno" aria-hidden="true"><use href="#i-wa"/></svg>Escribinos<span class="solo-pc">&nbsp;por WhatsApp</span></a>
+      </div>
+      <p class="nota entra"><span class="estrellas" aria-hidden="true"><svg><use href="#i-estrella"/></svg><svg><use href="#i-estrella"/></svg><svg><use href="#i-estrella"/></svg><svg><use href="#i-estrella"/></svg><svg><use href="#i-estrella"/></svg></span>5,0 en Google · 76 reseñas</p>
+    </div>
+
+    <div class="mar" aria-hidden="true">
+      <div class="sol"></div>
+      <div class="agua"></div>
+      <div class="ola ola-1"></div>
+      <div class="ola ola-2"></div>
+      <div class="brillo"><i></i><i></i><i></i><i></i><i></i></div>
+      <svg class="surfista" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M6 84Q50 75 96 81Q52 90 6 84Z" fill="currentColor" stroke-width="2"/><path d="M33 81l6-15 11-9M70 80l-5-15-11-8" stroke-width="7"/><path d="M52 56l-6-19" stroke-width="10"/><circle cx="44" cy="26" r="6.5" fill="currentColor" stroke="none"/><path d="M45 39l-15 5-11-4M49 39l15 3 12-6" stroke-width="5"/></svg>
+      <div class="ola ola-3"></div>
+      <div class="ola ola-4"></div>
+      <div class="ola espuma"></div>
+      <div class="ola playa"></div>
+    </div>
+  </section>
+
+  <section class="ahora" aria-labelledby="ahora-t">
+    <div class="wrap">
+      <div class="ahora-card sube">
+        <div>
+          <span class="vivo"><i></i>En vivo</span>
+          <h2 id="ahora-t">El mar ahora en Punta del Este</h2>
+        </div>
+        <dl class="ahora-datos">
+          <div><dt><svg class="i" aria-hidden="true"><use href="#i-ola"/></svg>Olas</dt><dd data-m="olas">–</dd></div>
+          <div><dt><svg class="i" aria-hidden="true"><use href="#i-reloj"/></svg>Período</dt><dd data-m="periodo">–</dd></div>
+          <div><dt><svg class="i" aria-hidden="true"><use href="#i-viento"/></svg>Viento</dt><dd data-m="viento">–</dd></div>
+          <div><dt><svg class="i" aria-hidden="true"><use href="#i-termo"/></svg>Agua</dt><dd data-m="agua">–</dd></div>
+        </dl>
+        <p class="ahora-pie"><span data-m="hora">Cargando el pronóstico…</span> Pronóstico general de la zona (Open-Meteo), no de una playa en particular.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="cinta" aria-hidden="true"><div class="cinta-in">
+    <span>Iniciación</span><span>Perfeccionamiento</span><span>Clases privadas</span><span>Grupales</span><span>Niños y adultos</span><span>Tabla y traje incluidos</span><span>5,0 en Google</span>
+    <span>Iniciación</span><span>Perfeccionamiento</span><span>Clases privadas</span><span>Grupales</span><span>Niños y adultos</span><span>Tabla y traje incluidos</span><span>5,0 en Google</span>
+  </div></div>
+
+  <!-- ───────── Clases ───────── -->
+  <section class="seccion" id="clases">
+    <div class="wrap">
+      <div class="cabeza sube">
+        <p class="antetitulo">Elegí la tuya</p>
+        <h2>Clases para cada nivel</h2>
+        <p>Desde la primera vez que agarrás una tabla hasta cuando ya querés ir por más. Para chicos y grandes.</p>
+      </div>
+
+      <div class="clases">
+        <article class="clase sube">
+          <div class="clase-arte" aria-hidden="true">
+            <svg viewBox="0 0 300 132" preserveAspectRatio="xMidYMid slice"><rect width="300" height="132" fill="#cdeef0"/><circle cx="238" cy="60" r="26" fill="#ffb27f"/><path d="M0 78c40-12 70-12 100 0s70 12 100 0 70-12 100 0v54H0z" fill="#7fd0cc"/><path d="M0 98c40-8 70-8 100 0s70 8 100 0 70-8 100 0v34H0z" fill="#33b5b8"/><path d="M0 116c50-6 100-6 150 0s100 6 150 0v16H0z" fill="#f4e7cd"/></svg>
+            <span class="nivel">Nunca surfeaste</span>
+          </div>
+          <div class="clase-txt">
+            <h3>Iniciación</h3>
+            <p>Tu primera vez en el agua. Aprendés a remar, a leer la espuma y a pararte en la tabla, paso a paso.</p>
+            <ul class="datos">
+              <li><span>Para</span><span>Niños y adultos</span></li>
+              <li><span>Duración</span><span><span class="tbd">[completar]</span></span></li>
+              <li><span>Precio</span><span>A consultar</span></li>
+            </ul>
+            <div class="clase-acc">
+              <a class="btn btn-reserva" href="#" data-reservar>Reservar</a>
+              <a class="btn btn-linea" href="#" data-wa data-msg="Hola! Quiero info sobre las clases de iniciación.">Consultar</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="clase sube">
+          <div class="clase-arte" aria-hidden="true">
+            <svg viewBox="0 0 300 132" preserveAspectRatio="xMidYMid slice"><rect width="300" height="132" fill="#a9e0e2"/><path d="M0 70c30-30 70-46 120-40 34 4 50 22 44 40-6-14-26-22-48-14C86 66 60 86 0 86z" fill="#1f8f9c"/><path d="M118 30c34 4 50 22 44 40-5-10-16-16-30-16" fill="none" stroke="#e6f6f4" stroke-width="5" stroke-linecap="round"/><path d="M0 86c60 0 90-20 150-20s90 20 150 20v46H0z" fill="#0f6476"/><path d="M0 112c50-6 100-6 150 0s100 6 150 0v20H0z" fill="#45bdbd"/></svg>
+            <span class="nivel">Ya te parás</span>
+          </div>
+          <div class="clase-txt">
+            <h3>Perfeccionamiento</h3>
+            <p>Para los que ya se paran y quieren más: tomar olas verdes, girar y elegir mejor qué ola remar.</p>
+            <ul class="datos">
+              <li><span>Para</span><span>Niños y adultos</span></li>
+              <li><span>Duración</span><span><span class="tbd">[completar]</span></span></li>
+              <li><span>Precio</span><span>A consultar</span></li>
+            </ul>
+            <div class="clase-acc">
+              <a class="btn btn-reserva" href="#" data-reservar>Reservar</a>
+              <a class="btn btn-linea" href="#" data-wa data-msg="Hola! Quiero info sobre las clases de perfeccionamiento.">Consultar</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="clase sube">
+          <div class="clase-arte" aria-hidden="true">
+            <svg viewBox="0 0 300 132" preserveAspectRatio="xMidYMid slice"><rect width="300" height="132" fill="#ffe0c2"/><circle cx="150" cy="70" r="40" fill="#ff8a5b"/><path d="M0 84c40-10 70-10 100 0s70 10 100 0 70-10 100 0v48H0z" fill="#33b5b8"/><path d="M112 98c20-8 56-8 76 0-20 6-56 6-76 0z" fill="#fbf5e8"/><path d="M0 110c50-6 100-6 150 0s100 6 150 0v22H0z" fill="#1a8796"/></svg>
+            <span class="nivel">Uno a uno</span>
+          </div>
+          <div class="clase-txt">
+            <h3>Clases privadas</h3>
+            <p>Vos y tu instructor, a tu ritmo. Ideal si querés avanzar más rápido o arrancar con más confianza.</p>
+            <ul class="datos">
+              <li><span>Para</span><span>Niños y adultos</span></li>
+              <li><span>Duración</span><span><span class="tbd">[completar]</span></span></li>
+              <li><span>Precio</span><span>A consultar</span></li>
+            </ul>
+            <div class="clase-acc">
+              <a class="btn btn-reserva" href="#" data-reservar>Reservar</a>
+              <a class="btn btn-linea" href="#" data-wa data-msg="Hola! Quiero info sobre las clases privadas.">Consultar</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="clase sube">
+          <div class="clase-arte" aria-hidden="true">
+            <svg viewBox="0 0 300 132" preserveAspectRatio="xMidYMid slice"><rect width="300" height="132" fill="#cdeef0"/><path d="M0 64c40-10 70-10 100 0s70 10 100 0 70-10 100 0v68H0z" fill="#45bdbd"/><path d="M0 92c50-8 100-8 150 0s100 8 150 0v40H0z" fill="#f4e7cd"/><g fill="#ff8a5b"><path d="M40 104c14-6 40-6 54 0-14 5-40 5-54 0z"/></g><g fill="#0f6476"><path d="M118 112c14-6 40-6 54 0-14 5-40 5-54 0z"/></g><g fill="#dc4b22"><path d="M196 102c14-6 40-6 54 0-14 5-40 5-54 0z"/></g></svg>
+            <span class="nivel">En grupo</span>
+          </div>
+          <div class="clase-txt">
+            <h3>Clases grupales</h3>
+            <p>Con amigos, en familia o sumándote a un grupo. Mismo aprendizaje y bastantes más risas.</p>
+            <ul class="datos">
+              <li><span>Para</span><span>Niños y adultos</span></li>
+              <li><span>Duración</span><span><span class="tbd">[completar]</span></span></li>
+              <li><span>Precio</span><span>A consultar</span></li>
+            </ul>
+            <div class="clase-acc">
+              <a class="btn btn-reserva" href="#" data-reservar>Reservar</a>
+              <a class="btn btn-linea" href="#" data-wa data-msg="Hola! Quiero info sobre las clases grupales.">Consultar</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="ninos sube">
+        <svg class="i" aria-hidden="true"><use href="#i-chicos"/></svg>
+        <p><b>Clases para niños:</b> desde los <span class="tbd">[completar: edad mínima]</span> años. <span class="tbd">[completar: ¿algún adulto tiene que quedarse en la playa?]</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── Por qué ───────── -->
+  <section class="seccion porque" id="por-que">
+    <div class="wrap">
+      <div class="cabeza sube">
+        <p class="antetitulo" style="color:var(--sol)">Por qué con nosotros</p>
+        <h2>Surfeá tranquilo</h2>
+        <p>Lo único que tenés que traer son ganas (y protector solar).</p>
+      </div>
+
+      <div class="porque-grid">
+        <div class="nota-google sube">
+          <div class="sol-chico" aria-hidden="true"></div>
+          <div class="cinco">5,0</div>
+          <span class="estrellas" aria-label="5 de 5 estrellas"><svg><use href="#i-estrella"/></svg><svg><use href="#i-estrella"/></svg><svg><use href="#i-estrella"/></svg><svg><use href="#i-estrella"/></svg><svg><use href="#i-estrella"/></svg></span>
+          <p><b>De promedio en 76 reseñas de Google.</b> Lo dicen los alumnos, no nosotros.</p>
+          <a class="btn btn-claro" href="https://www.google.com/search?q=Olas+del+Este+escuela+de+surf+Punta+del+Este" target="_blank" rel="noopener">Leer las reseñas <svg class="i" aria-hidden="true"><use href="#i-flecha"/></svg></a>
+        </div>
+
+        <div class="razones">
+          <div class="razon sube">
+            <div class="ic"><svg class="i" aria-hidden="true"><use href="#i-instructor"/></svg></div>
+            <h3>Instructores que te acompañan</h3>
+            <p>Te enseñan desde la arena hasta tu primera ola. <span class="tbd">[completar: certificaciones y años de experiencia]</span></p>
+          </div>
+          <div class="razon sube">
+            <div class="ic"><svg class="i" aria-hidden="true"><use href="#i-tabla"/></svg></div>
+            <h3>Equipo incluido</h3>
+            <p>Tabla y traje de neoprene incluidos en la clase. No tenés que comprar ni alquilar nada.</p>
+          </div>
+          <div class="razon sube">
+            <div class="ic"><svg class="i" aria-hidden="true"><use href="#i-escudo"/></svg></div>
+            <h3>Seguridad primero</h3>
+            <p>Clases pensadas para cada nivel, sin apuros. <span class="tbd">[completar: tamaño de grupos, seguro, primeros auxilios]</span></p>
+          </div>
+          <div class="razon sube">
+            <div class="ic"><svg class="i lleno" aria-hidden="true"><use href="#i-estrella"/></svg></div>
+            <h3>5,0 en Google</h3>
+            <p>Un 5,0 de promedio en 76 reseñas. La mejor carta de presentación que podemos tener.</p>
+          </div>
+        </div>
+      </div>
+
+      <p class="frase-mar sube">El mar lo pone Punta del Este. La tabla y el traje, nosotros.</p>
+    </div>
+  </section>
+
+  <!-- ───────── Cómo reservar ───────── -->
+  <section class="seccion" id="reservar">
+    <div class="wrap">
+      <div class="cabeza sube">
+        <p class="antetitulo">Así de fácil</p>
+        <h2>Reservá en 3 pasos</h2>
+        <p>Las reservas y los pagos van por AimHarder, la misma app que ya usan nuestros alumnos.</p>
+      </div>
+      <ol class="pasos" style="padding:0;margin:0;list-style:none">
+        <li class="paso sube"><h3>Elegí tu clase</h3><p>Iniciación, perfeccionamiento, privada o grupal. ¿Dudas? Escribinos por WhatsApp.</p></li>
+        <li class="paso sube"><h3>Reservá y pagá en AimHarder</h3><p>Elegís el día y el horario que te quedan bien y listo, tu lugar queda guardado.</p></li>
+        <li class="paso sube"><h3>Vení a la playa</h3><p>Con malla, toalla y protector. Del resto nos encargamos nosotros.</p></li>
+      </ol>
+      <div class="reservar-cta sube">
+        <a class="btn btn-reserva" href="#" data-reservar><svg class="i" aria-hidden="true"><use href="#i-calendario"/></svg>Reservar en AimHarder</a>
+        <a class="btn btn-wa" href="#" data-wa data-msg="Hola! Quiero reservar una clase de surf."><svg class="i lleno" aria-hidden="true"><use href="#i-wa"/></svg>Prefiero WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── Dónde ───────── -->
+  <section class="seccion donde" id="donde">
+    <div class="wrap">
+      <div class="cabeza sube">
+        <p class="antetitulo">Nos vemos en el agua</p>
+        <h2>Dónde estamos</h2>
+      </div>
+      <div class="donde-grid">
+        <div class="donde-info sube">
+          <div class="dato"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg><div><b>Punta del Este, Uruguay</b><span>Punto de encuentro: <span class="tbd">[completar: playa y parada]</span></span></div></div>
+          <div class="dato"><svg class="i" aria-hidden="true"><use href="#i-reloj"/></svg><div><b>Horarios</b><span><span class="tbd">[completar: días y horarios de clase, temporada]</span></span></div></div>
+          <div class="dato"><svg class="i lleno" aria-hidden="true"><use href="#i-wa"/></svg><div><b>¿Dudas antes de venir?</b><span>Escribinos por WhatsApp y te ayudamos a elegir tu clase.</span></div></div>
+          <a class="btn btn-linea" href="https://www.google.com/maps/search/?api=1&query=Punta+del+Este%2C+Uruguay" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg>Cómo llegar</a>
+        </div>
+        <div class="mapa sube">
+          <span class="tbd">[completar: ubicación exacta en el mapa]</span>
+          <iframe title="Mapa de Punta del Este" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Punta%20del%20Este%2C%20Uruguay&z=12&output=embed"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── Preguntas ───────── -->
+  <section class="seccion faq" id="preguntas">
+    <div class="wrap">
+      <div class="cabeza sube">
+        <p class="antetitulo">Antes de venir</p>
+        <h2>Preguntas frecuentes</h2>
+      </div>
+      <div class="faq-lista sube">
+        <details open><summary>¿Tengo que saber surfear?</summary><p>No. La clase de iniciación es justamente para los que nunca se subieron a una tabla.</p></details>
+        <details><summary>¿Qué tengo que llevar?</summary><p>Malla, toalla y protector solar. La tabla y el traje de neoprene están incluidos.</p></details>
+        <details><summary>¿Cómo reservo y pago?</summary><p>Por AimHarder: elegís la clase, el día y el horario, y pagás ahí mismo. Si tenés dudas, escribinos por WhatsApp.</p></details>
+        <details><summary>¿Desde qué edad pueden venir los chicos?</summary><p><span class="tbd">[completar: edad mínima y si un adulto tiene que quedarse]</span></p></details>
+        <details><summary>¿Necesito saber nadar?</summary><p><span class="tbd">[completar]</span></p></details>
+        <details><summary>¿Qué pasa si el mar no está para clase?</summary><p><span class="tbd">[completar: si se reprograma o se devuelve la plata]</span></p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────── Cierre ───────── -->
+  <section class="seccion cierre">
+    <div class="wrap sube">
+      <p class="antetitulo">¿Arrancamos?</p>
+      <h2>Tu primera ola<br>te está esperando</h2>
+      <p>Reservá tu clase en un minuto o escribinos y te ayudamos a elegir.</p>
+      <div class="acciones">
+        <a class="btn btn-reserva" href="#" data-reservar><svg class="i" aria-hidden="true"><use href="#i-calendario"/></svg>Reservar clase</a>
+        <a class="btn btn-wa" href="#" data-wa data-msg="Hola! Quiero info sobre las clases de surf."><svg class="i lleno" aria-hidden="true"><use href="#i-wa"/></svg>Escribinos por WhatsApp</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="pie" id="contacto">
+  <div class="wrap pie-grid">
+    <div>
+      <a class="marca" href="#inicio">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#0f6476"/><circle cx="26" cy="16" r="6.5" fill="#ff8a5b"/><path d="M4 28c5-6.5 10-6.5 14-2s9 4.5 14-2 4-1.5 4-1.5V40H4z" fill="#33b5b8"/></svg>
+        <span>Olas del Este</span>
+      </a>
+      <p class="lema">Escuela de surf en Punta del Este, Uruguay. Clases para niños y adultos.</p>
+    </div>
+    <div>
+      <h4>Horarios</h4>
+      <ul><li><span class="tbd">[completar: días y horarios]</span></li><li><span class="tbd">[completar: temporada]</span></li></ul>
+    </div>
+    <div>
+      <h4>Contacto</h4>
+      <ul>
+        <li><a class="linea" href="#" data-wa data-msg="Hola! Quiero info sobre las clases de surf."><svg class="i lleno" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp <span class="tbd">[completar]</span></a></li>
+        <li><span class="linea"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg><span class="tbd">[completar: email]</span></span></li>
+        <li><span class="linea"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg>Punta del Este, Maldonado</span></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Seguinos</h4>
+      <ul>
+        <li><a class="linea" href="#" data-insta><svg class="i" aria-hidden="true"><use href="#i-insta"/></svg>Instagram <span class="tbd">[completar: @usuario]</span></a></li>
+        <li><a class="linea" href="#" data-reservar><svg class="i" aria-hidden="true"><use href="#i-calendario"/></svg>Reservas en AimHarder</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap credito">
+    <span>© <span id="anio">2026</span> Olas del Este · Escuela de surf</span>
+    <span class="crow"><small>Diseño y desarrollo</small><img src="crow-icon.png" alt="" width="18" height="18"><img src="crow-wordmark.png" alt="Crow Agency" width="90" height="14"></span>
+  </div>
+</footer>
+
+<div class="barra oculta" id="barra" role="region" aria-label="Reservar o escribir">
+  <a class="btn btn-reserva" href="#" data-reservar><svg class="i" aria-hidden="true"><use href="#i-calendario"/></svg>Reservar en AimHarder</a>
+  <a class="btn btn-wa" href="#" data-wa data-msg="Hola! Quiero info sobre las clases de surf."><svg class="i lleno" aria-hidden="true"><use href="#i-wa"/></svg><span>WhatsApp</span></a>
+</div>
+
+<div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  // ── Datos a completar ──────────────────────────────────────────────
+  // Link de reservas de AimHarder de la escuela (p. ej. 'https://olasdeleste.aimharder.com/schedule').
+  var AIMHARDER = '';
+  // WhatsApp: solo dígitos con código de país (p. ej. '598…'). Vacío: WhatsApp se abre con el
+  // mensaje listo y deja elegir el contacto.
+  var WHATSAPP = '';
+  // Instagram, sin la @.
+  var INSTAGRAM = '';
+  // ───────────────────────────────────────────────────────────────────
+
+  var aviso = document.getElementById('aviso'), reloj;
+  function avisar(html) {
+    aviso.innerHTML = html;
+    aviso.classList.add('ve');
+    clearTimeout(reloj);
+    reloj = setTimeout(function () { aviso.classList.remove('ve'); }, 3800);
+  }
+
+  document.querySelectorAll('[data-reservar]').forEach(function (a) {
+    if (AIMHARDER) { a.href = AIMHARDER; a.target = '_blank'; a.rel = 'noopener'; return; }
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      avisar('Acá se abre la página de reservas de AimHarder de la escuela. <span class="tbd">[completar: link]</span>');
+    });
+  });
+
+  document.querySelectorAll('[data-wa]').forEach(function (a) {
+    a.href = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(a.getAttribute('data-msg') || 'Hola!');
+    a.target = '_blank'; a.rel = 'noopener';
+  });
+
+  document.querySelectorAll('[data-insta]').forEach(function (a) {
+    if (INSTAGRAM) { a.href = 'https://www.instagram.com/' + INSTAGRAM + '/'; a.target = '_blank'; a.rel = 'noopener'; return; }
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      avisar('Acá va el Instagram de la escuela. <span class="tbd">[completar: @usuario]</span>');
+    });
+  });
+
+  document.getElementById('anio').textContent = new Date().getFullYear();
+
+  // La barra de reservar/WhatsApp aparece cuando los botones de la portada ya no se ven.
+  var barra = document.getElementById('barra'), heroAcc = document.getElementById('hero-acc');
+  if ('IntersectionObserver' in window && heroAcc) {
+    new IntersectionObserver(function (en) { barra.classList.toggle('oculta', en[0].isIntersecting); }).observe(heroAcc);
+  } else {
+    barra.classList.remove('oculta');
+  }
+
+  // El mar ahora: olas y agua del modelo marino de Open-Meteo, viento del meteorológico. Sin clave.
+  // Puntos frente a Punta del Este (el marino necesita un punto en el agua).
+  var MAR = 'https://marine-api.open-meteo.com/v1/marine?latitude=-34.95&longitude=-54.88&current=wave_height,wave_period,sea_surface_temperature&timezone=America%2FMontevideo';
+  var CLIMA = 'https://api.open-meteo.com/v1/forecast?latitude=-34.95&longitude=-54.92&current=wind_speed_10m,wind_direction_10m&timezone=America%2FMontevideo';
+  function campo(n) { return document.querySelector('[data-m="' + n + '"]'); }
+  function num(v, dec) { return v.toLocaleString('es-UY', { minimumFractionDigits: dec, maximumFractionDigits: dec }); }
+  function rumbo(g) { return ['N', 'NE', 'E', 'SE', 'S', 'SO', 'O', 'NO'][Math.round(g / 45) % 8]; }
+  function json(url) {
+    var c = 'AbortController' in window ? new AbortController() : null;
+    if (c) setTimeout(function () { c.abort(); }, 8000);
+    return fetch(url, c ? { signal: c.signal } : {}).then(function (r) { if (!r.ok) throw r; return r.json(); });
+  }
+  if (window.fetch) {
+    Promise.all([json(MAR), json(CLIMA)]).then(function (d) {
+      var m = d[0].current, w = d[1].current;
+      if (m.wave_height != null) campo('olas').innerHTML = num(m.wave_height, 1) + '<small>m</small>';
+      if (m.wave_period != null) campo('periodo').innerHTML = Math.round(m.wave_period) + '<small>s</small>';
+      if (w.wind_speed_10m != null) campo('viento').innerHTML = Math.round(w.wind_speed_10m) + '<small>km/h ' + rumbo(w.wind_direction_10m) + '</small>';
+      if (m.sea_surface_temperature != null) campo('agua').innerHTML = Math.round(m.sea_surface_temperature) + '<small>°C</small>';
+      campo('hora').textContent = 'Actualizado a las ' + String(m.time).slice(11, 16) + ' h.';
+    }).catch(function () {
+      campo('hora').textContent = 'No pudimos cargar el pronóstico ahora.';
+    });
+  }
+
+  // Cabecera: se vuelve sólida al dejar el cielo.
+  var topo = document.getElementById('topo');
+  function cabecera() { topo.classList.toggle('solida', window.scrollY > 40); }
+  window.addEventListener('scroll', cabecera, { passive: true });
+  cabecera();
+
+  // Las tarjetas aparecen al llegar a ellas.
+  var sube = document.querySelectorAll('.sube');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entradas) {
+      entradas.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('ve'); io.unobserve(en.target); } });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    sube.forEach(function (el) { io.observe(el); });
+  } else {
+    sube.forEach(function (el) { el.classList.add('ve'); });
+  }
+})();
+</script>
+</body>
+</html>

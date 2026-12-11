@@ -129,6 +129,11 @@ export const SITES = [
     include: ['index.html', 'og.jpg', 'crow-icon.png', 'crow-wordmark.png', 'img', 'fonts'],
     title: 'Pepe Peña · Arquitecto', what: 'Arquitecto · web de obras y contacto por WhatsApp · La Barra, Punta del Este', origin: '__ORIGIN__',
   },
+  {
+    name: 'olas-del-este', kind: 'static', from: '.',
+    include: ['index.html', 'og.jpg', 'crow-icon.png', 'crow-wordmark.png', 'fonts'],
+    title: 'Olas del Este · Escuela de surf', what: 'Escuela de surf · web con reservas en AimHarder y WhatsApp · Punta del Este', origin: '__ORIGIN__',
+  },
 ]
 
 // ROOT_SITE: el servicio de Railway que sirve una sola muestra en la raíz de su propio dominio
