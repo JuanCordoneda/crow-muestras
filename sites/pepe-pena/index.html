@@ -106,6 +106,10 @@ button,input,select,textarea{font:inherit;color:inherit}
 .ficha{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin:4px 0 0;font-size:15px}
 .ficha dt{color:var(--mudo);font-weight:600}
 .ficha dd{margin:0;font-weight:600}
+.archivo{display:flex;align-items:center;gap:14px;background:var(--arena);border:1px solid var(--linea);border-radius:14px;padding:10px;margin:0}
+.archivo img{width:140px;height:auto;border-radius:8px;flex:none;filter:saturate(.9)}
+.archivo figcaption{font-size:13.5px;color:var(--mudo);line-height:1.45}
+.archivo b{display:block;color:var(--tinta);font-size:14.5px}
 .cita{border-left:3px solid var(--terra);padding:2px 0 2px 16px;font:italic 500 19px/1.45 var(--serif);color:var(--tinta)}
 .cita cite{display:block;margin-top:6px;font:600 13.5px/1.4 var(--sans);font-style:normal;color:var(--mudo)}
 @media (max-width:860px){.destacada{grid-template-columns:1fr}.destacada .marco img{aspect-ratio:16/10;min-height:0}}
@@ -274,7 +278,7 @@ form.pedido .btn{width:100%}
       <article class="destacada aparece">
         <figure class="marco">
           <img src="img/parador.svg" alt="Dibujo de un parador de playa con un deck largo de madera que llega hasta el agua" width="1200" height="760" loading="lazy">
-          <figcaption><span class="ejemplo">Ejemplo</span>Foto del parador por sumar</figcaption>
+          <figcaption><span class="ejemplo">Ejemplo</span>Dibujo: faltan fotos grandes del parador</figcaption>
         </figure>
         <div class="destacada-txt">
           <span class="real"><svg class="i"><use href="#i-check"/></svg>Obra de Pepe</span>
@@ -282,9 +286,14 @@ form.pedido .btn{width:100%}
           <dl class="ficha">
             <dt>Lugar</dt><dd>Playa Montoya, La Barra</dd>
             <dt>Tipo</dt><dd>Parador de playa</dd>
+            <dt>Temporada</dt><dd>Verano 2007</dd>
             <dt>Rol</dt><dd>Proyecto</dd>
           </dl>
-          <p style="color:var(--tinta2)">Un parador abierto a la playa, con un deck largo hasta el agua que sirve para los desfiles del verano y para bajar al mar.</p>
+          <p style="color:var(--tinta2)">El parador de mayor estructura del Este en su momento: decks sobre la playa, restaurante, barra de tragos, espacio de pilates y gimnasio, y baños conectados a la red de saneamiento.</p>
+          <figure class="archivo">
+            <img src="img/parador-2007.jpg" alt="Entrada del parador Movistar Montoya Beach, con el cartel sobre una estructura de vigas blancas, verano 2007" width="200" height="160" loading="lazy">
+            <figcaption><b>La entrada del parador, verano 2007</b>Foto: LatinSpots</figcaption>
+          </figure>
           <blockquote class="cita">«Un parador cinco estrellas, proyectado por el arquitecto argentino Pepe Peña.»<cite>Revista Gente</cite></blockquote>
         </div>
       </article>
@@ -404,6 +413,11 @@ form.pedido .btn{width:100%}
           <span class="medio">LR21 · Uruguay</span>
           <p>Nota sobre la playa Montoya y su parador, proyectado por Pepe Peña, arquitecto argentino radicado en La Barra.</p>
           <a href="https://www.lr21.com.uy/comunidad/438159-montoya-una-de-las-playas-top" target="_blank" rel="noopener">Leer la nota <svg class="i"><use href="#i-flecha"/></svg></a>
+        </article>
+        <article class="nota aparece">
+          <span class="medio">LatinSpots · 2007</span>
+          <p>Nota sobre el parador Movistar Montoya Beach en La Barra, el verano 2007: decks sobre la playa, restaurante, pilates y gimnasio.</p>
+          <a href="https://www.latinspots.com/noticia/meeting-point-y-movistar-en-punta-del-este/12317" target="_blank" rel="noopener">Leer la nota <svg class="i"><use href="#i-flecha"/></svg></a>
         </article>
       </div>
     </div>

@@ -11,6 +11,10 @@ Instagram profesional, ni obras publicadas aparte del parador: esta es la págin
   del 8/9/2024, pública). En los comentarios él dice que es «una tipología de casas que diseñé». Está
   recortada para sacar el título «ARQUITECTO PEPE PEÑA»; el original queda en `recursos/` (fuera de git).
   Va en la portada, en la primera obra de la grilla y en `og.jpg`.
+- **Foto del parador:** `img/parador-2007.jpg` es la única foto que hay en internet (LatinSpots, nota del
+  26/01/2007; 200×160 px). Va chica, como foto de archivo con crédito. Es una foto de prensa: para la web
+  final de Pepe hay que reemplazarla por fotos suyas o pedir permiso. La nota confirma la temporada 2007 y
+  los datos del parador (decks, restaurante, pilates, gimnasio, Gaby Alvarez de RR.PP.).
 - **Lo de ejemplo** (con cartel «Ejemplo»): el parador (dibujo `parador.svg`, no hay foto suya), el
   retrato «PP» y cuatro fotos de referencia de Unsplash, que no son obras de Pepe y se cambian por las
   suyas: `casa-dunas.webp` (Serjan Midili), `casa-pinos.webp` (Polina Kuzovkova), `reforma.webp`
