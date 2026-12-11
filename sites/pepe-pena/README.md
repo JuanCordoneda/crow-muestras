@@ -11,8 +11,13 @@ Instagram profesional, ni obras publicadas aparte del parador: esta es la págin
   del 8/9/2024, pública). En los comentarios él dice que es «una tipología de casas que diseñé». Está
   recortada para sacar el título «ARQUITECTO PEPE PEÑA»; el original queda en `recursos/` (fuera de git).
   Va en la portada, en la primera obra de la grilla y en `og.jpg`.
-- **Lo de ejemplo** (con cartel «Ejemplo»): el parador (dibujo, no hay foto), las otras dos obras, el
-  retrato «PP» y los SVG de `img/`. Las fotos familiares de su Facebook no se usan.
+- **Lo de ejemplo** (con cartel «Ejemplo»): el parador (dibujo `parador.svg`, no hay foto suya), el
+  retrato «PP» y cuatro fotos de referencia de Unsplash, que no son obras de Pepe y se cambian por las
+  suyas: `casa-dunas.webp` (Serjan Midili), `casa-pinos.webp` (Polina Kuzovkova), `reforma.webp`
+  (Margo Evardson) y `planos.webp` (Sven Mieke). Licencia de Unsplash (uso libre, sin crédito
+  obligatorio). Los originales quedan en `recursos/unsplash/` (fuera de git).
+- **No usar** fotos de su Pinterest (son pines de otros arquitectos) ni las fotos familiares de su
+  Facebook. El parador tampoco lleva foto de otro parador: es obra real suya.
 - **Por confirmar con Pepe:** servicios (los cuatro son una propuesta), los pasos de «Cómo trabajo», el
   año del parador y su rol exacto, y las zonas.
 - **WhatsApp:** falta el número. Va en `WHATSAPP`, al principio del `<script>`. Sin número, el
